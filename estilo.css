@@ -231,3 +231,11 @@ main .cinfo a:hover{text-decoration:underline}
 .person .role{color:var(--teal);font-size:14.5px;margin:0}
 .person p{color:var(--ink-soft);font-size:15px;margin:0}
 .equipe-intro{max-width:64ch;margin:0 0 38px;color:var(--ink-soft)}
+
+/* fotos de biomassa na página Tecnologia */
+.biomassas{display:grid;gap:22px;margin:0}
+@media (min-width:700px){.biomassas{grid-template-columns:1fr 1fr;gap:28px}}
+.biomassas figure{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;box-shadow:var(--shadow)}
+.biomassas img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.biomassas figcaption{padding:16px 18px;color:var(--ink-soft);font-size:15.5px}
+.biomassas figcaption strong{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:4px}

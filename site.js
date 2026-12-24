@@ -8,7 +8,6 @@ const MENU = [
   { rot:"Serviços",  url:"servicos.html" },
   { rot:"Patentes",  url:"patentes.html" },
   { rot:"Publicações",url:"publicacoes.html" },
-  { rot:"Mídia",     url:"midia.html" },
   { rot:"Contato",   url:"contato.html" },
 ];
 

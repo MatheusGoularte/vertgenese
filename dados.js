@@ -36,13 +36,13 @@ const PRODUTOS = [
   // img: opcional — ex.: "imagens/mfc-arroz.jpg"
   // detalhe: texto da página interna do produto (pode ter vários parágrafos)
   // aplicacoes: lista de usos. Deixe [] se não quiser mostrar.
-  { nome:"MFC de casca de arroz — branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Fibra de alta alvura para aplicações onde a cor do material final importa.", img:"",
+  { nome:"MFC de casca de arroz branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
+    desc:"Fibra de alta alvura para aplicações onde a cor do material final importa.", img:"imagens/mfc-arroz-branqueada.jpg",
     detalhe:"Celulose microfibrilada obtida de casca de arroz submetida a branqueamento antes da desfibrilação mecânica. A remoção da lignina residual eleva a alvura e reduz o escurecimento térmico durante a secagem, o que interessa quando o material entra em produto de cor clara ou translúcido.\n\nA suspensão é produzida em moinho de discos, com número de passes ajustável conforme o grau de fibrilação desejado.",
     aplicacoes:["Reforço em filmes e revestimentos claros","Aditivo em formulações de base aquosa","Peças moldadas de cor clara"] },
 
-  { nome:"MFC de casca de arroz — não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"",
+  { nome:"MFC de casca de arroz não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
+    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/mfc-arroz-nao-branqueada.jpg",
     detalhe:"Versão obtida sem etapa de branqueamento. Mantém lignina e sílica da casca, o que reduz custo e consumo de insumos e pode ser vantajoso quando a cor do produto final não é restrição.\n\nA presença de lignina tende a favorecer comportamento hidrofóbico e resistência térmica em relação à fibra branqueada.",
     aplicacoes:["Peças moldadas técnicas","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
 
@@ -61,13 +61,28 @@ const PRODUTOS = [
     detalhe:"Uso de aparas de papelão ondulado como matéria-prima fibrosa. A fibra reciclada já passou por processos anteriores e apresenta menor comprimento, o que muda o comportamento na desfibrilação e no produto final.",
     aplicacoes:["Reforço em embalagem reciclada","Redução de fibra virgem em formulações"] },
 
+  { nome:"MFC de vagem de soja branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
+    desc:"Suspensão de alta alvura obtida da vagem de soja branqueada.", img:"imagens/mfc-vagem-soja-branqueada.jpg",
+    detalhe:"Celulose microfibrilada obtida da vagem de soja previamente branqueada. A remoção de lignina e extrativos eleva a alvura da suspensão e favorece a homogeneidade da fibrilação.\n\nA vagem é a estrutura que envolve o grão e é separada no beneficiamento, com grande volume disponível e baixo valor de destinação.",
+    aplicacoes:["Filmes finos de base celulósica","Reforço em formulações claras","Revestimentos"] },
+
+  { nome:"MFC de vagem de soja não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
+    desc:"Rota direta, sem branqueamento, mantendo lignina e extrativos.", img:"imagens/mfc-vagem-soja-nao-branqueada.jpg",
+    detalhe:"Celulose microfibrilada obtida da vagem de soja sem etapa de branqueamento. Mantém lignina e extrativos, o que reduz custo e consumo de insumos e tende a favorecer estabilidade frente à fotodegradação.",
+    aplicacoes:["Compósitos de base vegetal","Filmes técnicos","Aplicações onde a cor não é restrição"] },
+
+  { nome:"Filmes finos de celulose microfibrilada", categoria:"Filmes", estagio:"Bancada",
+    desc:"Filmes autossustentados obtidos por filtração a vácuo das suspensões de MFC.", img:"imagens/filme-arroz-branqueada.jpg",
+    detalhe:"Filmes finos formados a partir das suspensões de celulose microfibrilada por filtração a vácuo, em gramatura controlada. A composição química da biomassa de origem e a condição de branqueamento controlam a cor, a superfície e o desempenho do filme.\n\nProduzidos a partir de casca de arroz e de vagem de soja, nas condições branqueada e não branqueada, e avaliados quanto a reologia da suspensão, teor de sólidos, propriedades mecânicas, molhabilidade, absorção de água e comportamento frente à radiação ultravioleta.",
+    aplicacoes:["Embalagem de base celulósica","Substituição de filmes de origem fóssil","Revestimentos e camadas de barreira"] },
+
   { nome:"Revestimento de MFC para frutas", categoria:"Revestimentos", estagio:"Bancada",
     desc:"Película aplicada na superfície da fruta para prolongar a vida pós-colheita.", img:"",
     detalhe:"Revestimento de base celulósica aplicado na superfície da fruta, formando barreira que reduz a perda de água e a troca gasosa, retardando a senescência e estendendo a vida pós-colheita.\n\nAplicável por imersão ou aspersão, com formulação ajustável por espécie de fruta.",
     aplicacoes:["Prolongamento de vida útil pós-colheita","Redução de perdas no transporte e no varejo"] },
 
   { nome:"Celulose da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
-    desc:"Fração celulósica isolada, insumo para fibra, filme e derivados.", img:"",
+    desc:"Fração celulósica isolada, insumo para fibra, filme e derivados.", img:"imagens/celulose-arroz.jpg",
     detalhe:"Fração celulósica isolada por rota de fracionamento da casca de arroz, servindo de insumo para as demais linhas da empresa e para derivados de celulose.",
     aplicacoes:["Insumo para produção de MFC","Base para derivados celulósicos"] },
 
@@ -89,7 +104,7 @@ const PRODUTOS = [
 
 // Ordem dos filtros na página. Para criar categoria nova, acrescente aqui
 // e use o mesmo nome no campo "categoria" do produto.
-const CATEGORIAS = ["Celulose microfibrilada","Revestimentos","Frações da biomassa"];
+const CATEGORIAS = ["Celulose microfibrilada","Filmes","Revestimentos","Frações da biomassa"];
 
 const MIDIA = [
   // Ainda sem matérias. Enquanto esta lista estiver vazia, remova a linha
@@ -120,7 +135,7 @@ const EQUIPE = [
 ];
 
 const CONTATO = {
-  email:"EDITAR@vertgenese.com.br",   // trocar pelo e-mail real
+  email:"matheusdepgoularte@gmail.com",
   whatsapp:"",                        // vazio = o link de WhatsApp não aparece
   cidade:"Pelotas, Rio Grande do Sul",
   cnpj:"53.927.908/0001-01",
