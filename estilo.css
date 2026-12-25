@@ -239,3 +239,30 @@ main .cinfo a:hover{text-decoration:underline}
 .biomassas img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .biomassas figcaption{padding:16px 18px;color:var(--ink-soft);font-size:15.5px}
 .biomassas figcaption strong{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:4px}
+
+/* desenhos técnicos na página de serviços */
+.desenhos{display:grid;gap:24px;margin:46px 0 0}
+@media (min-width:860px){.desenhos{grid-template-columns:1fr 1fr;gap:28px}}
+.desenhos figure{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;box-shadow:var(--shadow)}
+.desenhos svg.dw{display:block;width:100%;height:auto;background:var(--bg-alt)}
+.desenhos figcaption{padding:16px 18px;color:var(--ink-soft);font-size:15.5px}
+.desenhos figcaption strong{display:block;color:var(--ink);font-size:17px;font-weight:600;margin-bottom:4px}
+
+svg.dw{font-family:"IBM Plex Sans",sans-serif}
+svg.dw .dw-wall{fill:none;stroke:var(--ink-soft);stroke-width:7}
+svg.dw .dw-line{fill:none;stroke:var(--ink-soft);stroke-width:1.2}
+svg.dw .dw-faint{fill:none;stroke:var(--ink-soft);stroke-width:1;opacity:.45}
+svg.dw .dw-eq{fill:none;stroke:var(--teal);stroke-width:1.8}
+svg.dw .dw-accent{fill:none;stroke:var(--teal);stroke-width:1.4}
+svg.dw .dw-area{fill:var(--teal);opacity:.07;stroke:none}
+svg.dw .dw-dash{fill:none;stroke:var(--ink-soft);stroke-width:1.2;stroke-dasharray:6 5}
+svg.dw .dw-gap{fill:var(--bg-alt);stroke:none}
+svg.dw .dw-flow{fill:none;stroke:var(--ochre);stroke-width:1.6;stroke-dasharray:7 5}
+svg.dw .dw-arrow{fill:var(--ochre);stroke:none}
+svg.dw .dw-dim{fill:none;stroke:var(--ink-soft);stroke-width:1}
+svg.dw .dw-arrow-dim{fill:var(--ink-soft);stroke:none}
+svg.dw .dw-dot{fill:var(--ink-soft);stroke:none}
+svg.dw .dw-center{fill:none;stroke:var(--teal);stroke-width:1;stroke-dasharray:14 4 3 4;opacity:.75}
+svg.dw .dw-hatch{stroke:var(--teal);stroke-width:.9;opacity:.5}
+svg.dw .dw-label{fill:var(--ink-soft);font-size:13px;stroke:none}
+svg.dw .dw-cut{stroke:var(--teal);stroke-width:1.8}
