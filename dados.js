@@ -72,7 +72,7 @@ const PRODUTOS = [
     aplicacoes:["Embalagem de base celulósica","Substituição de filmes de origem fóssil","Revestimentos e camadas de barreira"] },
 
   { nome:"Revestimento anticorrosivo para metais", categoria:"Revestimentos", estagio:"Bancada",
-    desc:"Película de origem vegetal que protege superfícies metálicas contra corrosão.", img:"",
+    desc:"Película de origem vegetal que protege superfícies metálicas contra corrosão.", img:"imagens/revestimento-anticorrosivo.jpg",
     detalhe:"Revestimento desenvolvido a partir de frações obtidas na pirólise de biomassa, aplicado sobre superfície metálica para retardar o processo corrosivo. A formulação é de base vegetal e aproveita uma corrente que costuma ser descartada na carbonização.\n\nO desempenho é acompanhado por ensaios eletroquímicos e de exposição, avaliando aderência, integridade e aspecto da película ao longo do tempo.",
     aplicacoes:["Proteção de peças e estruturas metálicas","Primer de base vegetal","Acabamento protetor em ambiente agressivo"] },
 
