@@ -22,7 +22,7 @@ var ICONE_FIBRA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 function ajustaFavicon(){
   /* remove os ícones que o navegador já tenha resolvido e recoloca com versão nova.
      Se trocar o arquivo do ícone algum dia, aumente o número em VERSAO_ICONE. */
-  var VERSAO_ICONE = "3";
+  var VERSAO_ICONE = "5";
   Array.prototype.forEach.call(
     document.querySelectorAll("link[rel*='icon']"), function(l){ l.parentNode.removeChild(l); });
 
