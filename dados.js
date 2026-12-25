@@ -77,7 +77,7 @@ const PRODUTOS = [
     aplicacoes:["Proteção de peças e estruturas metálicas","Primer de base vegetal","Acabamento protetor em ambiente agressivo"] },
 
   { nome:"Tinta preta de alcatrão de madeira", categoria:"Revestimentos", estagio:"Bancada",
-    desc:"Tinta natural, de cor preta própria, obtida do alcatrão da pirólise da madeira.", img:"",
+    desc:"Tinta natural, de cor preta própria, obtida do alcatrão da pirólise da madeira.", img:"imagens/tinta-alcatrao.jpg",
     detalhe:"Tinta de base vegetal com pigmentação própria, obtida do alcatrão gerado na pirólise da madeira. Dispensa pigmento sintético e dá destino a uma fração normalmente descartada no processo de carbonização.\n\nAplicada sobre madeira, forma película escura de acabamento fosco e atua também na proteção da superfície.",
     aplicacoes:["Pintura e proteção de madeira","Acabamento de peças e mobiliário","Substituição de tintas de base fóssil"] },
 
