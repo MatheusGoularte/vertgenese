@@ -155,7 +155,7 @@ const CONTATO = {
   whatsapp:"",                        // vazio = o link de WhatsApp não aparece
   cidade:"Pelotas, Rio Grande do Sul",
   cnpj:"53.927.908/0001-01",
-  linkedin:"",
+  linkedin:"https://www.linkedin.com/company/vert-genese",
   instagram:"https://www.instagram.com/vertgenese/",
 };
 
