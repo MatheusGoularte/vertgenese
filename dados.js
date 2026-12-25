@@ -39,22 +39,17 @@ const PRODUTOS = [
   { nome:"MFC de casca de arroz branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
     desc:"Fibra de alta alvura para aplicações onde a cor do material final importa.", img:"imagens/mfc-arroz-branqueada.jpg",
     detalhe:"Celulose microfibrilada obtida de casca de arroz submetida a branqueamento antes da desfibrilação mecânica. A remoção da lignina residual eleva a alvura e reduz o escurecimento térmico durante a secagem, o que interessa quando o material entra em produto de cor clara ou translúcido.\n\nA suspensão é produzida em moinho de discos, com número de passes ajustável conforme o grau de fibrilação desejado.",
-    aplicacoes:["Reforço em filmes e revestimentos claros","Aditivo em formulações de base aquosa","Peças moldadas de cor clara"] },
+    aplicacoes:["Reforço em filmes e revestimentos claros","Aditivo em formulações de base aquosa","Filmes de cor clara"] },
 
   { nome:"MFC de casca de arroz não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
     desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/mfc-arroz-nao-branqueada.jpg",
     detalhe:"Versão obtida sem etapa de branqueamento. Mantém lignina e sílica da casca, o que reduz custo e consumo de insumos e pode ser vantajoso quando a cor do produto final não é restrição.\n\nA presença de lignina tende a favorecer comportamento hidrofóbico e resistência térmica em relação à fibra branqueada.",
-    aplicacoes:["Peças moldadas técnicas","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
+    aplicacoes:["Filmes técnicos","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
 
   { nome:"MFC de casca de soja", categoria:"Celulose microfibrilada", estagio:"Bancada",
     desc:"Aproveitamento de resíduo abundante do esmagamento de soja.", img:"",
     detalhe:"A casca de soja é gerada em grande volume nas esmagadoras e hoje segue majoritariamente para ração. Por ter teor celulósico relevante e baixa dureza, é uma das biomassas mais favoráveis à desfibrilação mecânica direta.",
-    aplicacoes:["Reforço em papel e cartão","Espessante e estabilizante","Matriz para peças moldadas"] },
-
-  { nome:"MFC de farelo de nabo forrageiro", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Obtida do farelo pós-extração mecânica de óleo, com óleo residual presente.", img:"",
-    detalhe:"Rota desenvolvida a partir do farelo que sobra da prensagem mecânica do nabo forrageiro, que ainda carrega óleo residual. A investigação avalia como esse óleo influencia a desfibrilação e as propriedades da suspensão obtida.",
-    aplicacoes:["Valorização de resíduo de esmagamento","Suspensões para revestimento"] },
+    aplicacoes:["Reforço em papel e cartão","Espessante e estabilizante","Matriz para filmes"] },
 
   { nome:"MFC de papelão reciclado", categoria:"Celulose microfibrilada", estagio:"Bancada",
     desc:"Repolpação de aparas de papelão ondulado como fonte de fibra.", img:"",
@@ -75,6 +70,16 @@ const PRODUTOS = [
     desc:"Filmes autossustentados obtidos por filtração a vácuo das suspensões de MFC.", img:"imagens/filme-arroz-branqueada.jpg",
     detalhe:"Filmes finos formados a partir das suspensões de celulose microfibrilada por filtração a vácuo, em gramatura controlada. A composição química da biomassa de origem e a condição de branqueamento controlam a cor, a superfície e o desempenho do filme.\n\nProduzidos a partir de casca de arroz e de vagem de soja, nas condições branqueada e não branqueada, e avaliados quanto a reologia da suspensão, teor de sólidos, propriedades mecânicas, molhabilidade, absorção de água e comportamento frente à radiação ultravioleta.",
     aplicacoes:["Embalagem de base celulósica","Substituição de filmes de origem fóssil","Revestimentos e camadas de barreira"] },
+
+  { nome:"Revestimento anticorrosivo para metais", categoria:"Revestimentos", estagio:"Bancada",
+    desc:"Película de origem vegetal que protege superfícies metálicas contra corrosão.", img:"",
+    detalhe:"Revestimento desenvolvido a partir de frações obtidas na pirólise de biomassa, aplicado sobre superfície metálica para retardar o processo corrosivo. A formulação é de base vegetal e aproveita uma corrente que costuma ser descartada na carbonização.\n\nO desempenho é acompanhado por ensaios eletroquímicos e de exposição, avaliando aderência, integridade e aspecto da película ao longo do tempo.",
+    aplicacoes:["Proteção de peças e estruturas metálicas","Primer de base vegetal","Acabamento protetor em ambiente agressivo"] },
+
+  { nome:"Tinta preta de alcatrão de madeira", categoria:"Revestimentos", estagio:"Bancada",
+    desc:"Tinta natural, de cor preta própria, obtida do alcatrão da pirólise da madeira.", img:"",
+    detalhe:"Tinta de base vegetal com pigmentação própria, obtida do alcatrão gerado na pirólise da madeira. Dispensa pigmento sintético e dá destino a uma fração normalmente descartada no processo de carbonização.\n\nAplicada sobre madeira, forma película escura de acabamento fosco e atua também na proteção da superfície.",
+    aplicacoes:["Pintura e proteção de madeira","Acabamento de peças e mobiliário","Substituição de tintas de base fóssil"] },
 
   { nome:"Revestimento de MFC para frutas", categoria:"Revestimentos", estagio:"Bancada",
     desc:"Película aplicada na superfície da fruta para prolongar a vida pós-colheita.", img:"",

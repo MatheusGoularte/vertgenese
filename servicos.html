@@ -108,7 +108,7 @@
         <figcaption><strong>Inovação de processo</strong>Arranjo de linha, seleção e dimensionamento de equipamento, definição de parâmetros e balanço de massa.</figcaption>
       </figure>
       <figure>
-        <svg class="dw" viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho técnico de uma peça moldada: vista superior cotada e corte com espessura de parede.">
+        <svg class="dw" viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho técnico de um painel metálico revestido: vista superior cotada e detalhe ampliado da película sobre o substrato.">
   <defs>
     <marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
       <path d="M0 0 L10 5 L0 10 z" class="dw-arrow-dim"/>
@@ -121,51 +121,49 @@
     </pattern>
   </defs>
 
-  <!-- vista superior -->
-  <rect x="104" y="48" width="300" height="150" rx="22" class="dw-eq"/>
-  <rect x="126" y="68" width="256" height="110" rx="14" class="dw-line"/>
-  <rect x="146" y="86" width="216" height="74" rx="9" class="dw-faint"/>
-  <!-- linhas de centro -->
-  <path d="M254 32 v182 M88 123 h332" class="dw-center"/>
   <text x="108" y="40" class="dw-label">Vista superior</text>
 
-  <!-- cota largura -->
+  <!-- painel -->
+  <rect x="112" y="54" width="296" height="148" rx="6" class="dw-eq"/>
+  <rect x="134" y="74" width="252" height="108" rx="3" class="dw-area"/>
+  <rect x="134" y="74" width="252" height="108" rx="3" class="dw-dash"/>
+  <circle cx="150" cy="70" r="7" class="dw-line"/>
+  <path d="M260 38 v180 M96 128 h328" class="dw-center"/>
+  <text x="260" y="172" class="dw-label" text-anchor="middle">área revestida</text>
+
+  <!-- cotas -->
   <g class="dw-dim">
-    <path d="M104 228 h300" marker-start="url(#setaB)" marker-end="url(#setaA)"/>
-    <path d="M104 204 v30 M404 204 v30"/>
-    <text x="254" y="248" class="dw-label" text-anchor="middle">240 mm</text>
+    <path d="M112 232 h296" marker-start="url(#setaB)" marker-end="url(#setaA)"/>
+    <path d="M112 208 v30 M408 208 v30"/>
+    <text x="260" y="252" class="dw-label" text-anchor="middle">150 mm</text>
   </g>
-  <!-- cota altura -->
   <g class="dw-dim">
-    <path d="M444 48 v150" marker-start="url(#setaB)" marker-end="url(#setaA)"/>
-    <path d="M410 48 h40 M410 198 h40"/>
-    <text x="456" y="128" class="dw-label">120 mm</text>
+    <path d="M446 54 v148" marker-start="url(#setaB)" marker-end="url(#setaA)"/>
+    <path d="M414 54 h40 M414 202 h40"/>
+    <text x="458" y="132" class="dw-label">100 mm</text>
   </g>
 
-  <!-- corte -->
-  <g>
-    <path d="M104 300 h300" class="dw-faint"/>
-    <path d="M110 300 l14 -34 h58 v-16 h136 v16 h58 l14 34 z" fill="url(#hachC)" class="dw-cut"/>
-    <path d="M124 266 h58 v-16 h136 v16 h58" class="dw-accent"/>
-    <text x="416" y="274" class="dw-label">Corte A-A</text>
-  </g>
-  <!-- espessura -->
+  <!-- detalhe ampliado -->
+  <text x="112" y="286" class="dw-label">Detalhe ampliado</text>
+  <rect x="112" y="300" width="296" height="40" fill="url(#hachC)" class="dw-cut"/>
+  <rect x="112" y="290" width="296" height="10" class="dw-coat"/>
+  <path d="M112 300 h296" class="dw-accent"/>
+
+  <!-- chamadas -->
   <g class="dw-dim">
-    <path d="M318 258 l112 44"/>
-    <circle cx="318" cy="258" r="3" class="dw-dot"/>
-    <text x="434" y="306" class="dw-label">parede 1,2 mm</text>
+    <path d="M330 295 l96 -30"/>
+    <circle cx="330" cy="295" r="3" class="dw-dot"/>
+    <text x="430" y="262" class="dw-label">película 40 µm</text>
   </g>
-  <!-- angulo de saida -->
   <g class="dw-dim">
-    <path d="M124 266 l-26 22"/>
-    <circle cx="124" cy="266" r="3" class="dw-dot"/>
-    <text x="94" y="306" class="dw-label" text-anchor="end">saída 3°</text>
+    <path d="M330 322 l96 26"/>
+    <circle cx="330" cy="322" r="3" class="dw-dot"/>
+    <text x="430" y="352" class="dw-label">substrato metálico</text>
   </g>
 
-  <text x="104" y="366" class="dw-label">Peça moldada em celulose microfibrilada</text>
-  <text x="456" y="366" class="dw-label" text-anchor="end">esc. 1:2</text>
+  <text x="112" y="366" class="dw-label">Painel de ensaio revestido</text>
 </svg>
-        <figcaption><strong>Inovação de produto</strong>Geometria, espessura de parede, ângulo de saída do molde e requisitos de desempenho do material.</figcaption>
+        <figcaption><strong>Inovação de produto</strong>Formulação, espessura de película, aderência ao substrato e desempenho em ensaio de exposição.</figcaption>
       </figure>
     </div>
   </div>

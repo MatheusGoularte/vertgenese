@@ -266,3 +266,4 @@ svg.dw .dw-center{fill:none;stroke:var(--teal);stroke-width:1;stroke-dasharray:1
 svg.dw .dw-hatch{stroke:var(--teal);stroke-width:.9;opacity:.5}
 svg.dw .dw-label{fill:var(--ink-soft);font-size:13px;stroke:none}
 svg.dw .dw-cut{stroke:var(--teal);stroke-width:1.8}
+svg.dw .dw-coat{fill:var(--teal);opacity:.55;stroke:none}
