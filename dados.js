@@ -42,7 +42,7 @@ const PRODUTOS = [
     aplicacoes:["Reforço em filmes e revestimentos claros","Aditivo em formulações de base aquosa","Filmes de cor clara"] },
 
   { nome:"MFC de casca de arroz não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/mfc-arroz-nao-branqueada.jpg",
+    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/gel-mfc-arroz.jpg",
     detalhe:"Versão obtida sem etapa de branqueamento. Mantém lignina e sílica da casca, o que reduz custo e consumo de insumos e pode ser vantajoso quando a cor do produto final não é restrição.\n\nA presença de lignina tende a favorecer comportamento hidrofóbico e resistência térmica em relação à fibra branqueada.",
     aplicacoes:["Filmes técnicos","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
 
