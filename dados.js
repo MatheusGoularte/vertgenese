@@ -47,7 +47,7 @@ const PRODUTOS = [
     aplicacoes:["Filmes técnicos","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
 
   { nome:"MFC de casca de soja", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Aproveitamento de resíduo abundante do esmagamento de soja.", img:"",
+    desc:"Aproveitamento de resíduo abundante do esmagamento de soja.", img:"imagens/casca-soja.jpg",
     detalhe:"A casca de soja é gerada em grande volume nas esmagadoras e hoje segue majoritariamente para ração. Por ter teor celulósico relevante e baixa dureza, é uma das biomassas mais favoráveis à desfibrilação mecânica direta.",
     aplicacoes:["Reforço em papel e cartão","Espessante e estabilizante","Matriz para filmes"] },
 
