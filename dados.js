@@ -146,7 +146,7 @@ const PARCEIROS = [
   { nome:"InovAgro · EMBRAPII", desc:"Unidade EMBRAPII de tecnologias para agricultura", logo:"imagens/parceiros/embrapii-inovagro.png" },
   { nome:"LABPMAT", desc:"Laboratório de Polímeros e Materiais Lignocelulósicos", logo:"imagens/parceiros/labpmat.png", site:"https://www.instagram.com/laboratoriopmat/" },
   { nome:"Ciência da Madeira", desc:"Grupo de pesquisa em ciência e tecnologia da madeira", logo:"imagens/parceiros/ciencia-madeira.png" },
-  { nome:"GNanoAgro", desc:"Grupo de nanotecnologia agroflorestal da UFPR", logo:"imagens/parceiros/gnanoagro.png" },
+  { nome:"GNanoAgro", desc:"Grupo de nanotecnologia agroflorestal da UFPR", logo:"imagens/parceiros/gnanoagro.png", site:"https://www.instagram.com/gnanoagro.ufpr/" },
   { nome:"MAI/DAI · CNPq", desc:"Mestrado e Doutorado Acadêmico para Inovação", logo:"imagens/parceiros/mai-dai.png" },
 ];
 
