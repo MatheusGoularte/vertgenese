@@ -57,13 +57,13 @@ const PRODUTOS = [
     aplicacoes:["Reforço em embalagem reciclada","Redução de fibra virgem em formulações"] },
 
   { nome:"MFC de vagem de soja branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Suspensão de alta alvura obtida da vagem de soja branqueada.", img:"imagens/mfc-vagem-soja-branqueada.jpg",
+    desc:"Suspensão de alta alvura obtida da vagem de soja branqueada.", img:"imagens/embalagem-mfc-vagem-soja-branqueada.jpg", encaixe:"inteiro",
     detalhe:"Celulose microfibrilada obtida da vagem de soja previamente branqueada. A remoção de lignina e extrativos eleva a alvura da suspensão e favorece a homogeneidade da fibrilação.\n\nA vagem é a estrutura que envolve o grão e é separada no beneficiamento, com grande volume disponível e baixo valor de destinação.",
     aplicacoes:["Filmes finos de base celulósica","Reforço em formulações claras","Revestimentos"] },
 
   { nome:"MFC de vagem de soja não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Rota direta, sem branqueamento, mantendo lignina e extrativos.", img:"imagens/mfc-vagem-soja-nao-branqueada.jpg",
-    detalhe:"Celulose microfibrilada obtida da vagem de soja sem etapa de branqueamento. Mantém lignina e extrativos, o que reduz custo e consumo de insumos e tende a favorecer estabilidade frente à fotodegradação.",
+    desc:"Rota direta, sem branqueamento, mantendo lignina e extrativos.", img:"imagens/embalagem-mfc-vagem-soja-nao-branqueada.jpg", encaixe:"inteiro",
+    detalhe:"Celulose microfibrilada obtida da vagem de soja sem etapa de branqueamento. Mantém lignina e extrativos, o que reduz custo e consumo de insumos e tende a favorecer estabilidade frente à fotodegradação.\n\nA suspensão apresenta coloração castanha, característica da biomassa de origem, e é indicada quando a cor do produto final não é restrição. A vagem é separada no beneficiamento do grão e hoje tem destinação de baixo valor.",
     aplicacoes:["Compósitos de base vegetal","Filmes técnicos","Aplicações onde a cor não é restrição"] },
 
   { nome:"Filmes finos de celulose microfibrilada", categoria:"Filmes", estagio:"Bancada",
