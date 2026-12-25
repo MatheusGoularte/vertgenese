@@ -82,8 +82,8 @@ const PRODUTOS = [
     aplicacoes:["Pintura e proteção de madeira","Acabamento de peças e mobiliário","Substituição de tintas de base fóssil"] },
 
   { nome:"Revestimento de MFC para frutas", categoria:"Revestimentos", estagio:"Bancada",
-    desc:"Película aplicada na superfície da fruta para prolongar a vida pós-colheita.", img:"",
-    detalhe:"Revestimento de base celulósica aplicado na superfície da fruta, formando barreira que reduz a perda de água e a troca gasosa, retardando a senescência e estendendo a vida pós-colheita.\n\nAplicável por imersão ou aspersão, com formulação ajustável por espécie de fruta.",
+    desc:"Película aplicada na superfície da fruta para prolongar a vida pós-colheita.", img:"imagens/revestimento-frutas.jpg",
+    detalhe:"Revestimento de base celulósica aplicado na superfície da fruta, formando barreira que reduz a perda de água e a troca gasosa, retardando a senescência e estendendo a vida pós-colheita.\n\nAplicável por imersão ou aspersão, com formulação ajustável por espécie de fruta.\n\nNa comparação, a fruta da esquerda ficou sem revestimento e apresentou apodrecimento visível em poucos dias. A da direita, com o revestimento aplicado, manteve a qualidade por mais tempo.",
     aplicacoes:["Prolongamento de vida útil pós-colheita","Redução de perdas no transporte e no varejo"] },
 
   { nome:"Celulose da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
