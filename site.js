@@ -56,7 +56,8 @@ function montaCabecalho(){
   document.body.insertAdjacentHTML("afterbegin",
     '<div class="nav"><div class="wrap">'+
       '<a class="brand" href="index.html">'+
-        '<img src="imagens/marca.png" alt="Vert Genèse">'+
+        '<img class="marca-cheia" src="imagens/marca-horizontal.png" alt="Vert Genèse · Biorrefinaria Pelotense">'+
+        '<img class="marca-sim" src="imagens/marca.png" alt="Vert Genèse">'+
         '<span class="txt"><span class="nome">VERT GENÈSE</span><span class="tag">Biorrefinaria Pelotense</span></span>'+
       '</a><nav class="menu" id="menu-principal">'+itens+'</nav>'+
     '</div></div>');
@@ -81,7 +82,7 @@ function montaRodape(){
     '<p>'+esc(CONTATO.cidade)+'</p>';
   document.body.insertAdjacentHTML("beforeend",
     '<div class="rodape"><div class="wrap"><div class="cols">'+
-      '<div><img src="imagens/marca.png" alt=""><p>Materiais e processos a partir de biomassa residual da agroindústria.</p></div>'+
+      '<div><img src="imagens/marca-horizontal.png" alt=""><p>Materiais e processos a partir de biomassa residual da agroindústria.</p></div>'+
       '<div><h4>Navegação</h4>'+links+'</div>'+
       '<div><h4>Contato</h4>'+contato+'</div>'+
     '</div><div class="fim">Vert Genèse &middot; CNPJ '+esc(CONTATO.cnpj)+'</div></div></div>');
