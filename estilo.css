@@ -287,3 +287,24 @@ svg.dw .dw-coat{fill:var(--teal);opacity:.55;stroke:none}
 .parceiro figcaption{padding:14px 16px;border-top:1px solid var(--rule)}
 .parceiro strong{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
 .parceiro span{display:block;margin-top:2px;font-size:13.5px;color:var(--ink-soft);line-height:1.45}
+
+/* faixa de parceiros no alto da home */
+.faixa-parceiros{background:var(--card);border-bottom:1px solid var(--rule);padding:26px 0}
+.faixa-parceiros p{margin:0 0 16px;font-size:14px;color:var(--ink-soft);text-align:center;max-width:none}
+.faixa-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 26px}
+.faixa-logos img{height:52px;width:auto;max-width:150px;object-fit:contain;opacity:.95;border-radius:3px}
+@media (max-width:600px){.faixa-logos img{height:42px;max-width:120px}}
+
+/* convite final */
+.convite{background:linear-gradient(105deg,var(--petrol) 0%,#1B4A31 100%);color:#EAF3EC;border-bottom:none}
+.convite h2,.convite p{color:#EAF3EC}
+.convite .sub{color:#C3DACA}
+.vazio{font-style:normal;color:var(--ink-soft)}
+
+/* etapas numeradas */
+.etapas{list-style:none;margin:0;padding:0;display:grid;gap:22px;counter-reset:etapa}
+@media (min-width:820px){.etapas{grid-template-columns:repeat(3,1fr);gap:28px}}
+.etapas li{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:24px;box-shadow:var(--shadow)}
+.etapas .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;margin-bottom:14px}
+.etapas h3{font-size:18px;font-weight:600;margin:0 0 8px}
+.etapas p{margin:0;color:var(--ink-soft);font-size:15.5px}

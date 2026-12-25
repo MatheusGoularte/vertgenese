@@ -6,8 +6,7 @@ const MENU = [
   { rot:"Tecnologia",url:"tecnologia.html" },
   { rot:"Portfólio", url:"portfolio.html",  sub:"categorias" },
   { rot:"Serviços",  url:"servicos.html" },
-  { rot:"Patentes",  url:"patentes.html" },
-  { rot:"Publicações",url:"publicacoes.html" },
+  { rot:"Ciência",   url:"ciencia.html",    sub:[ {rot:"Patentes", url:"ciencia.html#patentes"}, {rot:"Publicações", url:"ciencia.html#publicacoes"}, {rot:"Na mídia", url:"ciencia.html#midia"} ] },
   { rot:"Contato",   url:"contato.html" },
 ];
 
@@ -40,6 +39,7 @@ function ajustaFavicon(){
 
 function montaCabecalho(){
   var atual = (location.pathname.split("/").pop() || "index.html");
+  if (["patentes.html","publicacoes.html","midia.html"].indexOf(atual) >= 0) atual = "ciencia.html";
   var itens = MENU.map(function(m){
     var sub = "";
     if (m.sub === "categorias"){
@@ -97,8 +97,17 @@ function cardProduto(x){
 }
 
 function montaParceiros(){
+  if (typeof PARCEIROS === "undefined") return;
+
+  var faixa = document.getElementById("faixa-parceiros");
+  if (faixa){
+    faixa.innerHTML = PARCEIROS.map(function(p){
+      return '<img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" title="'+esc(p.nome)+'" loading="lazy">';
+    }).join("");
+  }
+
   var el = document.getElementById("lista-parceiros");
-  if (!el || typeof PARCEIROS === "undefined") return;
+  if (!el) return;
   el.innerHTML = PARCEIROS.map(function(p){
     return '<figure class="parceiro"><img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" loading="lazy">'+
       '<figcaption><strong>'+esc(p.nome)+'</strong><span>'+esc(p.desc)+'</span></figcaption></figure>';

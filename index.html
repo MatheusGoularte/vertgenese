@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612242342">
+<link rel="stylesheet" href="estilo.css?v=202612242348">
 </head>
 <body>
 <main>
@@ -39,6 +39,13 @@
   </div>
 </div>
 
+<div class="faixa-parceiros">
+  <div class="wrap">
+    <p>Coprodução, pesquisa aplicada e validação tecnológica com</p>
+    <div class="faixa-logos" id="faixa-parceiros"></div>
+  </div>
+</div>
+
 <section>
   <div class="wrap">
     <h2>Desenvolvimento de inovação para a indústria</h2>
@@ -61,21 +68,24 @@
   </div>
 </section>
 
-<section class="tint">
+<section class="convite">
   <div class="wrap">
-    <h2>Ecossistema de coprodução</h2>
-    <p class="sub">Atuamos junto a universidades, laboratórios e programas públicos de inovação. É essa rede que permite desenvolver, validar e proteger tecnologia com velocidade e com infraestrutura analítica de primeira linha.</p>
-    <div class="parceiros" id="lista-parceiros"></div>
+    <h2>Tem uma demanda técnica sem resposta na sua planta?</h2>
+    <p class="sub">Descreva o problema, a corrente residual ou o produto que você quer desenvolver. Respondemos com uma avaliação inicial das rotas possíveis e do que seria preciso testar.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="contato.html">Falar com a equipe técnica</a>
+      <a class="btn btn-ghost" href="servicos.html">Ver como trabalhamos</a>
+    </div>
   </div>
 </section>
 </main>
-<script src="dados.js?v=202612242342"></script>
+<script src="dados.js?v=202612242348"></script>
 <script>
 function montaPagina(){
   document.getElementById("destaques").innerHTML =
     PRODUTOS.slice(0,4).map(cardProduto).join("");
 }
 </script>
-<script src="site.js?v=202612242342"></script>
+<script src="site.js?v=202612242348"></script>
 </body>
 </html>
