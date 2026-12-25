@@ -37,12 +37,12 @@ const PRODUTOS = [
   // detalhe: texto da página interna do produto (pode ter vários parágrafos)
   // aplicacoes: lista de usos. Deixe [] se não quiser mostrar.
   { nome:"MFC de casca de arroz branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Fibra de alta alvura para aplicações onde a cor do material final importa.", img:"imagens/mfc-arroz-branqueada.jpg",
+    desc:"Fibra de alta alvura para aplicações onde a cor do material final importa.", img:"imagens/embalagem-mfc-arroz-branqueada.jpg", encaixe:"inteiro",
     detalhe:"Celulose microfibrilada obtida de casca de arroz submetida a branqueamento antes da desfibrilação mecânica. A remoção da lignina residual eleva a alvura e reduz o escurecimento térmico durante a secagem, o que interessa quando o material entra em produto de cor clara ou translúcido.\n\nA suspensão é produzida em moinho de discos, com número de passes ajustável conforme o grau de fibrilação desejado.",
     aplicacoes:["Reforço em filmes e revestimentos claros","Aditivo em formulações de base aquosa","Filmes de cor clara"] },
 
   { nome:"MFC de casca de arroz não branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/gel-mfc-arroz.jpg",
+    desc:"Rota sem branqueamento, menor custo e menor carga química de processo.", img:"imagens/embalagem-mfc-arroz-nao-branqueada.jpg", encaixe:"inteiro",
     detalhe:"Versão obtida sem etapa de branqueamento. Mantém lignina e sílica da casca, o que reduz custo e consumo de insumos e pode ser vantajoso quando a cor do produto final não é restrição.\n\nA presença de lignina tende a favorecer comportamento hidrofóbico e resistência térmica em relação à fibra branqueada.",
     aplicacoes:["Filmes técnicos","Compósitos de base vegetal","Aplicações onde a cor não é restrição"] },
 

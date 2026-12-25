@@ -432,3 +432,9 @@ a.contato-cartao:hover{border-color:var(--teal);transform:translateY(-2px)}
   letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft)}
 .contato-cartao .ct span{font-size:17px;overflow-wrap:break-word}
 .contato-cartao.sem-link{box-shadow:none;background:var(--bg-alt)}
+
+/* foto de embalagem: mostra a peça inteira, sem cortar */
+.prod .foto.contem{background:#FFFFFF}
+.prod .foto.contem img{object-fit:contain;padding:8px;box-sizing:border-box}
+.dfoto.contem{background:#FFFFFF}
+.dfoto.contem img{object-fit:contain;padding:14px;box-sizing:border-box}

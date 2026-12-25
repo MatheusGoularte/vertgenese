@@ -109,8 +109,9 @@ function montaRodape(){
 
 /* ---- listas reaproveitadas pelas páginas ---- */
 function cardProduto(x){
-  var foto = x.img ? '<div class="foto"><img src="'+esc(x.img)+'" alt="'+esc(x.nome)+'"></div>'
-                   : '<div class="foto">'+ICONE_FIBRA+'</div>';
+  var cls = "foto" + (x.encaixe === "inteiro" ? " contem" : "");
+  var foto = x.img ? '<div class="'+cls+'"><img src="'+esc(x.img)+'" alt="'+esc(x.nome)+'"></div>'
+                   : '<div class="'+cls+'">'+ICONE_FIBRA+'</div>';
   return '<a class="prod-link" href="produto.html?p='+encodeURIComponent(slug(x.nome))+'">'+
     '<div class="prod">'+foto+'<div class="txt"><h3>'+esc(x.nome)+'</h3><p>'+esc(x.desc)+'</p>'+
     (x.estagio ? '<span class="selo">'+esc(x.estagio)+'</span>' : '')+'</div></div></a>';
