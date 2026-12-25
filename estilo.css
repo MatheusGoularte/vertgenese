@@ -355,3 +355,80 @@ section > .wrap > p.sub,
     text-align:left;hyphens:manual;
   }
 }
+
+/* ===================== versão celular ===================== */
+.hamb{display:none}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+
+  /* cabeçalho com botão de menu */
+  .nav .wrap{min-height:64px;flex-wrap:nowrap;gap:12px}
+  .brand .marca-sim{height:34px}
+  .brand .nome{font-size:16px}
+  .brand .tag{font-size:10.5px}
+  .hamb{display:flex;flex-direction:column;justify-content:center;gap:5px;flex:none;
+    width:42px;height:42px;padding:0 9px;margin-right:-9px;background:none;border:0;cursor:pointer}
+  .hamb span{display:block;height:2px;background:var(--ink);border-radius:2px;
+    transition:transform .2s ease,opacity .15s ease}
+  .nav.menu-aberto .hamb span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav.menu-aberto .hamb span:nth-child(2){opacity:0}
+  .nav.menu-aberto .hamb span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--rule);
+    box-shadow:0 16px 30px rgba(19,41,30,.15);padding:4px 0 10px;font-size:14px}
+  .nav.menu-aberto .menu{display:flex}
+  .menu .item{border-top:1px solid var(--rule)}
+  .menu .item:first-child{border-top:0}
+  .menu .item > a,.menu .item > button{padding:15px 20px}
+  .menu .drop{padding:0 0 8px 20px}
+  .menu .drop a,.menu .drop button{padding:11px 0;font-size:15px}
+
+  /* primeira tela */
+  .hero{padding:46px 0 44px}
+  .hero h1{font-size:30px;line-height:1.14;max-width:none;margin-bottom:16px}
+  .hero p{font-size:16.5px}
+  .actions{display:grid;gap:11px;margin-top:26px}
+  .actions .btn{width:100%;box-sizing:border-box;text-align:center;padding:15px 16px}
+
+  /* ritmo vertical */
+  section{padding:46px 0}
+  h2{line-height:1.2}
+
+  /* fluxo da home mais curto */
+  .fluxo{margin-top:28px;gap:10px}
+  .fluxo figure img{aspect-ratio:16/10;object-fit:cover;width:100%;display:block}
+
+  /* produtos em duas colunas */
+  .prods,.destaque{grid-template-columns:1fr 1fr;gap:12px}
+  .prod .foto{aspect-ratio:1/1}
+  .prod .txt{padding:12px;gap:6px}
+  .prod h3{font-size:14px;line-height:1.3}
+  .prod p{font-size:12.5px;line-height:1.45}
+}
+
+@media (max-width:760px){
+  .menu .item:has(.drop) > a{position:relative;padding-right:46px}
+  .menu .item:has(.drop) > a::after{
+    content:"";position:absolute;right:22px;top:50%;width:7px;height:7px;
+    border-right:2px solid var(--ink-soft);border-bottom:2px solid var(--ink-soft);
+    transform:translate(0,-70%) rotate(45deg);transition:transform .2s ease}
+  .menu .item.aberto:has(.drop) > a::after{transform:translate(0,-20%) rotate(-135deg)}
+}
+
+/* cartões de contato */
+.contatos{display:grid;gap:12px}
+@media (min-width:700px){.contatos{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}}
+.contato-cartao{display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit;
+  background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;
+  box-shadow:var(--shadow);transition:border-color .16s ease,transform .16s ease}
+a.contato-cartao:hover{border-color:var(--teal);transform:translateY(-2px)}
+.contato-cartao svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--teal);stroke-width:1.6;
+  stroke-linecap:round;stroke-linejoin:round}
+.contato-cartao .ct{display:flex;flex-direction:column;min-width:0}
+.contato-cartao .ct strong{font-family:"Archivo","IBM Plex Sans",sans-serif;font-size:13px;font-weight:600;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft)}
+.contato-cartao .ct span{font-size:17px;overflow-wrap:break-word}
+.contato-cartao.sem-link{box-shadow:none;background:var(--bg-alt)}

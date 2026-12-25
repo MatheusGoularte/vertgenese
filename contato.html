@@ -8,24 +8,35 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612251554">
+<link rel="stylesheet" href="estilo.css?v=202612251926">
 </head>
 <body>
 <main>
 <div class="pagehead"><div class="wrap"><h1>Tem uma corrente residual sem destino de valor?</h1><p>Descreva o resíduo, o volume mensal e o destino atual. Respondemos com uma avaliação inicial das rotas possíveis.</p></div></div>
-<section><div class="wrap"><div class="cinfo" id="bloco" style="font-size:19px"></div></div></section>
+<section><div class="wrap"><div class="contatos" id="bloco"></div></div></section>
 </main>
-<script src="dados.js?v=202612251554"></script>
+<script src="dados.js?v=202612251926"></script>
 <script>
 function montaPagina(){
-  var l = ['<div><a href="mailto:'+esc(CONTATO.email)+'">'+esc(CONTATO.email)+'</a></div>'];
-  if (CONTATO.whatsapp) l.push('<div><a href="https://wa.me/'+esc(CONTATO.whatsapp)+'" target="_blank" rel="noopener">WhatsApp</a></div>');
-  if (CONTATO.linkedin) l.push('<div><a href="'+esc(CONTATO.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a></div>');
-  if (CONTATO.instagram) l.push('<div><a href="'+esc(CONTATO.instagram)+'" target="_blank" rel="noopener">Instagram</a></div>');
-  l.push('<div>'+esc(CONTATO.cidade)+'</div>');
+  function cartao(href, alvo, rot, val, icone){
+    return '<a class="contato-cartao" href="'+href+'"'+alvo+'>'+icone+
+      '<span class="ct"><strong>'+rot+'</strong><span>'+val+'</span></span></a>';
+  }
+  var EXT = ' target="_blank" rel="noopener"';
+  var iMail = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg>';
+  var iZap  = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M8.8 8.4c.3-.7.6-.7.9-.7h.7c.2 0 .5 0 .7.5l.9 2c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6.5.9 1.4 1.8 2.4 2.3.3.2.5.1.6 0l.6-.6c.2-.2.4-.2.6-.1l1.9.9c.3.2.4.3.4.5 0 .6-.3 1.3-.6 1.5-.4.3-1 .5-1.7.4-1.6-.3-3.6-1.4-5-3-1-1.2-1.7-2.5-1.9-3.5-.1-.8 0-1.4.3-1.9z"/></svg>';
+  var iInsta= '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>';
+  var iIn   = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="3"/><path d="M7.5 10.5v6M7.5 7.6v.1M11.5 16.5v-6M11.5 13c0-1.4.9-2.3 2.1-2.3s2.1.8 2.1 2.4v3.4"/></svg>';
+  var iMapa = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-6 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.4"/></svg>';
+
+  var l = [cartao('mailto:'+esc(CONTATO.email), '', 'E-mail', esc(CONTATO.email), iMail)];
+  if (CONTATO.whatsapp) l.push(cartao('https://wa.me/'+esc(CONTATO.whatsapp), EXT, 'WhatsApp', 'Falar agora', iZap));
+  if (CONTATO.linkedin) l.push(cartao(esc(CONTATO.linkedin), EXT, 'LinkedIn', 'Vert Genèse', iIn));
+  if (CONTATO.instagram) l.push(cartao(esc(CONTATO.instagram), EXT, 'Instagram', '@vertgenese', iInsta));
+  l.push('<div class="contato-cartao sem-link">'+iMapa+'<span class="ct"><strong>Onde estamos</strong><span>'+esc(CONTATO.cidade)+'</span></span></div>');
   document.getElementById("bloco").innerHTML = l.join("");
 }
 </script>
-<script src="site.js?v=202612251554"></script>
+<script src="site.js?v=202612251926"></script>
 </body>
 </html>

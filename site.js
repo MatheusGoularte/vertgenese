@@ -58,8 +58,28 @@ function montaCabecalho(){
         '<img class="marca-cheia" src="imagens/marca-horizontal.png" alt="Vert Genèse · Biorrefinaria Pelotense">'+
         '<img class="marca-sim" src="imagens/marca.png" alt="Vert Genèse">'+
         '<span class="txt"><span class="nome">VERT GENÈSE</span><span class="tag">Biorrefinaria Pelotense</span></span>'+
-      '</a><nav class="menu" id="menu-principal">'+itens+'</nav>'+
+      '</a>'+
+      '<button class="hamb" id="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">'+
+        '<span></span><span></span><span></span></button>'+
+      '<nav class="menu" id="menu-principal">'+itens+'</nav>'+
     '</div></div>');
+
+  var barra = document.querySelector(".nav");
+  var bt = document.getElementById("btn-menu");
+  if (bt && barra){
+    bt.addEventListener("click", function(){
+      var ab = barra.classList.toggle("menu-aberto");
+      bt.setAttribute("aria-expanded", ab ? "true" : "false");
+      bt.setAttribute("aria-label", ab ? "Fechar menu" : "Abrir menu");
+    });
+    document.addEventListener("click", function(ev){
+      if (barra.classList.contains("menu-aberto") && !barra.contains(ev.target)){
+        barra.classList.remove("menu-aberto");
+        bt.setAttribute("aria-expanded","false");
+        bt.setAttribute("aria-label","Abrir menu");
+      }
+    });
+  }
 
   if (window.matchMedia("(max-width:760px)").matches){
     Array.prototype.forEach.call(document.querySelectorAll("#menu-principal .item"), function(it){
