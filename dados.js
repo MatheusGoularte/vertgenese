@@ -143,7 +143,7 @@ const EQUIPE = [
 // logo: caminho do arquivo em imagens/parceiros/
 const PARCEIROS = [
   { nome:"UFPel", desc:"Universidade Federal de Pelotas", logo:"imagens/parceiros/ufpel.png" },
-  { nome:"InovAgro · EMBRAPII", desc:"Unidade EMBRAPII de tecnologias para agricultura", logo:"imagens/parceiros/embrapii-inovagro.png" },
+  { nome:"InovAgro · EMBRAPII", desc:"Unidade EMBRAPII de tecnologias para agricultura", logo:"imagens/parceiros/embrapii-inovagro.png", site:"https://wp.ufpel.edu.br/embrapii/" },
   { nome:"LABPMAT", desc:"Laboratório de Polímeros e Materiais Lignocelulósicos", logo:"imagens/parceiros/labpmat.png", site:"https://www.instagram.com/laboratoriopmat/" },
   { nome:"Ciência da Madeira", desc:"Grupo de pesquisa em ciência e tecnologia da madeira", logo:"imagens/parceiros/ciencia-madeira.png" },
   { nome:"GNanoAgro", desc:"Grupo de nanotecnologia agroflorestal da UFPR", logo:"imagens/parceiros/gnanoagro.png", site:"https://www.instagram.com/gnanoagro.ufpr/" },
