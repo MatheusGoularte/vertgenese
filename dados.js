@@ -52,7 +52,7 @@ const PRODUTOS = [
     aplicacoes:["Reforço em papel e cartão","Espessante e estabilizante","Matriz para filmes"] },
 
   { nome:"MFC de papelão reciclado", categoria:"Celulose microfibrilada", estagio:"Bancada",
-    desc:"Repolpação de aparas de papelão ondulado como fonte de fibra.", img:"",
+    desc:"Repolpação de aparas de papelão ondulado como fonte de fibra.", img:"imagens/papelao.jpg",
     detalhe:"Uso de aparas de papelão ondulado como matéria-prima fibrosa. A fibra reciclada já passou por processos anteriores e apresenta menor comprimento, o que muda o comportamento na desfibrilação e no produto final.",
     aplicacoes:["Reforço em embalagem reciclada","Redução de fibra virgem em formulações"] },
 
