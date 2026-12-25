@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Produto — Vert Genèse</title>
+<title>Produto - Vert Genèse</title>
 <link rel="icon" type="image/png" href="imagens/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612251323">
+<link rel="stylesheet" href="estilo.css?v=202612251329">
 </head>
 <body>
 <main>
 <section><div class="wrap" id="conteudo"></div></section>
 </main>
-<script src="dados.js?v=202612251323"></script>
+<script src="dados.js?v=202612251329"></script>
 <script>
 function montaPagina(){
   var alvo = new URLSearchParams(location.search).get("p");
@@ -25,7 +25,7 @@ function montaPagina(){
       '<a class="maislink" href="portfolio.html">Voltar ao portfólio</a>';
     return;
   }
-  document.title = x.nome + " — Vert Genèse";
+  document.title = x.nome + " - Vert Genèse";
   var foto = x.img ? '<div class="dfoto"><img src="'+esc(x.img)+'" alt="'+esc(x.nome)+'"></div>'
                    : '<div class="dfoto">'+ICONE_FIBRA+'</div>';
   var corpo = String(x.detalhe || x.desc || "").split("\n\n")
@@ -43,6 +43,6 @@ function montaPagina(){
       '</div></div>';
 }
 </script>
-<script src="site.js?v=202612251323"></script>
+<script src="site.js?v=202612251329"></script>
 </body>
 </html>

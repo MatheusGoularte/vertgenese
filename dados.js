@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════
-   CONTEÚDO EDITÁVEL — MEXA SÓ AQUI DENTRO
+   CONTEÚDO EDITÁVEL - MEXA SÓ AQUI DENTRO
    Para adicionar item novo: copie uma linha inteira { ... }, cole
    embaixo e troque o texto. Não apague as vírgulas nem as chaves.
    Campo "img" é opcional: pode ser link de imagem ou arquivo local
@@ -33,7 +33,7 @@ const PATENTES = [
 const PRODUTOS = [
   // categoria: use um dos nomes de CATEGORIAS lá embaixo
   // estagio: "Bancada", "Demonstrador" ou "Piloto"
-  // img: opcional — ex.: "imagens/mfc-arroz.jpg"
+  // img: opcional - ex.: "imagens/mfc-arroz.jpg"
   // detalhe: texto da página interna do produto (pode ter vários parágrafos)
   // aplicacoes: lista de usos. Deixe [] se não quiser mostrar.
   { nome:"MFC de casca de arroz branqueada", categoria:"Celulose microfibrilada", estagio:"Bancada",
@@ -117,7 +117,7 @@ const MIDIA = [
 ];
 
 const EQUIPE = [
-  // foto: opcional — caminho do arquivo, com a extensão exata. Vazio = card com as iniciais.
+  // foto: opcional - caminho do arquivo, com a extensão exata. Vazio = card com as iniciais.
   { nome:"Matheus Goularte", cargo:"Presidência · Pesquisa, Desenvolvimento e Inovação",
     resumo:"Engenheiro industrial madeireiro, mestre em Ciência e Engenharia de Materiais pela UFPel e doutorando na mesma área. Responsável técnico pelos projetos de desenvolvimento, com atuação em materiais lignocelulósicos, processos de polpação e rotas de biorrefinaria.",
     foto:"imagens/matheus.jpeg", linkedin:"" },
