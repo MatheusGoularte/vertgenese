@@ -1,13 +1,11 @@
 /* Navegação, rodapé e listas. Para mudar o menu, edite MENU logo abaixo. */
 
 const MENU = [
-  { rot:"Home",      url:"index.html" },
-  { rot:"Sobre",     url:"sobre.html",      sub:[ {rot:"A empresa", url:"sobre.html"}, {rot:"Equipe", url:"equipe.html"} ] },
-  { rot:"Tecnologia",url:"tecnologia.html" },
-  { rot:"Portfólio", url:"portfolio.html",  sub:"categorias" },
-  { rot:"Serviços",  url:"servicos.html" },
-  { rot:"Ciência",   url:"ciencia.html",    sub:[ {rot:"Patentes", url:"ciencia.html#patentes"}, {rot:"Publicações", url:"ciencia.html#publicacoes"}, {rot:"Na mídia", url:"ciencia.html#midia"} ] },
-  { rot:"Contato",   url:"contato.html" },
+  { rot:"Sobre",    url:"sobre.html",     sub:[ {rot:"A empresa", url:"sobre.html"}, {rot:"Equipe", url:"equipe.html"}, {rot:"Tecnologia", url:"tecnologia.html"} ] },
+  { rot:"Produtos", url:"portfolio.html", sub:"categorias" },
+  { rot:"Serviços", url:"servicos.html" },
+  { rot:"Na mídia", url:"ciencia.html" },
+  { rot:"Contato",  url:"contato.html" },
 ];
 
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){
@@ -40,6 +38,7 @@ function ajustaFavicon(){
 function montaCabecalho(){
   var atual = (location.pathname.split("/").pop() || "index.html");
   if (["patentes.html","publicacoes.html","midia.html"].indexOf(atual) >= 0) atual = "ciencia.html";
+  if (["equipe.html","tecnologia.html"].indexOf(atual) >= 0) atual = "sobre.html";
   var itens = MENU.map(function(m){
     var sub = "";
     if (m.sub === "categorias"){

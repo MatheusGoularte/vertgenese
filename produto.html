@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612251445">
+<link rel="stylesheet" href="estilo.css?v=202612251523">
 </head>
 <body>
 <main>
 <section><div class="wrap" id="conteudo"></div></section>
 </main>
-<script src="dados.js?v=202612251445"></script>
+<script src="dados.js?v=202612251523"></script>
 <script>
 function montaPagina(){
   var alvo = new URLSearchParams(location.search).get("p");
@@ -22,7 +22,7 @@ function montaPagina(){
   var el = document.getElementById("conteudo");
   if (!x){
     el.innerHTML = '<h2>Produto não encontrado</h2><p class="sub">O material que você procura pode ter mudado de nome.</p>'+
-      '<a class="maislink" href="portfolio.html">Voltar ao portfólio</a>';
+      '<a class="maislink" href="portfolio.html">Voltar aos produtos</a>';
     return;
   }
   document.title = x.nome + " - Vert Genèse";
@@ -33,7 +33,7 @@ function montaPagina(){
   var aplic = (x.aplicacoes && x.aplicacoes.length)
     ? '<h2>Aplicações</h2><ul class="aplic">'+x.aplicacoes.map(function(u){ return '<li>'+esc(u)+'</li>'; }).join("")+'</ul>' : "";
   el.innerHTML =
-    '<a class="voltar" href="portfolio.html">&larr; Voltar ao portfólio</a>'+
+    '<a class="voltar" href="portfolio.html">&larr; Voltar aos produtos</a>'+
     '<div class="dcabec">'+foto+
       '<div><h1>'+esc(x.nome)+'</h1>'+
         '<div class="dmeta"><span>'+esc(x.categoria)+'</span>'+
@@ -43,6 +43,6 @@ function montaPagina(){
       '</div></div>';
 }
 </script>
-<script src="site.js?v=202612251445"></script>
+<script src="site.js?v=202612251523"></script>
 </body>
 </html>
