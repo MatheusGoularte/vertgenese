@@ -54,7 +54,9 @@ h1,h2,h3{font-family:"Archivo","IBM Plex Sans",sans-serif;letter-spacing:-.02em;
 .brand .txt{display:flex;flex-direction:column;line-height:1.15}
 .brand .nome{font-family:"Archivo",sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
 .brand .tag{font-size:12px;color:var(--ink-soft);font-weight:400;letter-spacing:.01em}
-.menu{display:flex;gap:4px;font-size:15px;color:var(--ink-soft);flex-wrap:wrap}
+.menu{display:flex;gap:6px;flex-wrap:wrap;color:var(--ink);
+  font-family:"Archivo","IBM Plex Sans",sans-serif;font-size:13.5px;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase}
 .menu .item{position:relative}
 .menu .item > a,.menu .item > button{
   display:block;text-decoration:none;padding:20px 12px;color:inherit;
@@ -68,7 +70,7 @@ h1,h2,h3{font-family:"Archivo","IBM Plex Sans",sans-serif;letter-spacing:-.02em;
   opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .12s,transform .12s,visibility .12s;
 }
 .menu .item:hover .drop,.menu .item:focus-within .drop,.menu .item.aberto .drop{opacity:1;visibility:visible;transform:none}
-.menu .drop a,.menu .drop button{
+.menu .drop a,.menu .drop button{font-family:"Archivo","IBM Plex Sans",sans-serif;font-weight:500;text-transform:none;letter-spacing:0;font-size:14.5px;
   display:block;width:100%;text-align:left;padding:9px 16px;text-decoration:none;color:var(--ink-soft);
   font:inherit;background:none;border:0;cursor:pointer;
 }
