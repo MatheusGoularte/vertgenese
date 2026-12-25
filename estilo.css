@@ -289,11 +289,14 @@ svg.dw .dw-coat{fill:var(--teal);opacity:.55;stroke:none}
 .parceiro span{display:block;margin-top:2px;font-size:13.5px;color:var(--ink-soft);line-height:1.45}
 
 /* faixa de parceiros no alto da home */
-.faixa-parceiros{background:var(--card);border-bottom:1px solid var(--rule);padding:34px 0 36px}
-.faixa-parceiros p{margin:0 0 22px;font-size:13px;letter-spacing:.04em;color:var(--ink-soft);text-align:center;max-width:none}
-.faixa-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 40px}
-.faixa-logos img{height:50px;width:auto;object-fit:contain;display:block}
-@media (max-width:760px){.faixa-logos{gap:16px 28px}.faixa-logos img{height:36px}}
+.faixa-parceiros{background:var(--card);border-bottom:1px solid var(--rule);padding:58px 0 62px}
+.faixa-parceiros p{margin:0 0 38px;font-size:22px;line-height:1.35;font-weight:600;letter-spacing:-.01em;color:var(--ink);text-align:center;max-width:none}
+.faixa-logos{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;justify-items:center;gap:40px 28px;max-width:1000px;margin:0 auto}
+.faixa-logos .logo-parceiro{display:flex;align-items:center;justify-content:center}
+.faixa-logos img{height:78px;width:auto;max-width:100%;object-fit:contain;display:block}
+@media (max-width:900px){.faixa-logos{gap:32px 22px}.faixa-logos img{height:58px}}
+@media (max-width:560px){.faixa-parceiros{padding:42px 0 46px}.faixa-parceiros p{font-size:19px;margin-bottom:28px}
+  .faixa-logos{grid-template-columns:repeat(2,1fr);gap:28px 18px}.faixa-logos img{height:50px}}
 
 /* convite final */
 .convite{background:linear-gradient(105deg,var(--petrol) 0%,#1B4A31 100%);color:#EAF3EC;border-bottom:none}
