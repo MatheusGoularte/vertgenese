@@ -96,9 +96,19 @@ function cardProduto(x){
     (x.estagio ? '<span class="selo">'+esc(x.estagio)+'</span>' : '')+'</div></div></a>';
 }
 
+function montaParceiros(){
+  var el = document.getElementById("lista-parceiros");
+  if (!el || typeof PARCEIROS === "undefined") return;
+  el.innerHTML = PARCEIROS.map(function(p){
+    return '<figure class="parceiro"><img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" loading="lazy">'+
+      '<figcaption><strong>'+esc(p.nome)+'</strong><span>'+esc(p.desc)+'</span></figcaption></figure>';
+  }).join("");
+}
+
 document.addEventListener("DOMContentLoaded", function(){
   ajustaFavicon();
   montaCabecalho();
   if (typeof montaPagina === "function") montaPagina();
+  montaParceiros();
   montaRodape();
 });

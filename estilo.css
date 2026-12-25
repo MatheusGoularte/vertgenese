@@ -279,3 +279,11 @@ svg.dw .dw-coat{fill:var(--teal);opacity:.55;stroke:none}
 .fluxo-seta{display:flex;justify-content:center}
 .fluxo-seta svg{width:44px;height:12px;fill:none;stroke:#8FC0A0;stroke-width:1.5;stroke-linecap:round}
 @media (max-width:759px){.fluxo-seta svg{transform:rotate(90deg)}}
+
+/* ecossistema de parceiros */
+.parceiros{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.parceiro{margin:0;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;box-shadow:var(--shadow)}
+.parceiro img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#FFFFFF;padding:14px}
+.parceiro figcaption{padding:14px 16px;border-top:1px solid var(--rule)}
+.parceiro strong{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.parceiro span{display:block;margin-top:2px;font-size:13.5px;color:var(--ink-soft);line-height:1.45}
