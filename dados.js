@@ -142,13 +142,12 @@ const EQUIPE = [
 // Parceiros do ecossistema. Para acrescentar, copie uma linha e troque o texto.
 // logo: caminho do arquivo em imagens/parceiros/
 const PARCEIROS = [
-  { nome:"UFPel", desc:"Universidade Federal de Pelotas", logo:"imagens/parceiros/ufpel.jpg" },
-  { nome:"InovAgro · EMBRAPII", desc:"Unidade EMBRAPII de tecnologias para agropecuária", logo:"imagens/parceiros/embrapii-inovagro.jpg" },
-  { nome:"LA3PMAT", desc:"Laboratório de Materiais Poliméricos e Novas Biomoléculas", logo:"imagens/parceiros/la3pmat.jpg" },
-  { nome:"Ciência da Madeira", desc:"Grupo de pesquisa em ciência e tecnologia da madeira", logo:"imagens/parceiros/ciencia-madeira.jpg" },
-  { nome:"UFPR", desc:"Universidade Federal do Paraná", logo:"imagens/parceiros/ufpr.jpg" },
-  { nome:"GNanoAgro", desc:"Grupo de nanotecnologia agroflorestal da UFPR", logo:"imagens/parceiros/gnanoagro.jpg" },
-  { nome:"MAI/DAI · CNPq", desc:"Programa de mestrado e doutorado acadêmico para inovação", logo:"imagens/parceiros/mai-dai.jpg" },
+  { nome:"UFPel", desc:"Universidade Federal de Pelotas", logo:"imagens/parceiros/ufpel.png" },
+  { nome:"InovAgro · EMBRAPII", desc:"Unidade EMBRAPII de tecnologias para agricultura", logo:"imagens/parceiros/embrapii-inovagro.png" },
+  { nome:"LABPMAT", desc:"Laboratório de Polímeros e Materiais Lignocelulósicos", logo:"imagens/parceiros/labpmat.png" },
+  { nome:"Ciência da Madeira", desc:"Grupo de pesquisa em ciência e tecnologia da madeira", logo:"imagens/parceiros/ciencia-madeira.png" },
+  { nome:"GNanoAgro", desc:"Grupo de nanotecnologia agroflorestal da UFPR", logo:"imagens/parceiros/gnanoagro.png" },
+  { nome:"MAI/DAI · CNPq", desc:"Mestrado e Doutorado Acadêmico para Inovação", logo:"imagens/parceiros/mai-dai.png" },
 ];
 
 const CONTATO = {
