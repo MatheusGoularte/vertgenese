@@ -118,23 +118,29 @@ const MIDIA = [
 
 const EQUIPE = [
   // foto: opcional - caminho do arquivo, com a extensão exata. Vazio = card com as iniciais.
+  // formacao: opcional - some do card se ficar vazia.
   { nome:"Matheus Goularte", cargo:"Presidência · Pesquisa, Desenvolvimento e Inovação",
-    resumo:"Engenheiro industrial madeireiro, mestre em Ciência e Engenharia de Materiais pela UFPel e doutorando na mesma área. Responsável técnico pelos projetos de desenvolvimento, com atuação em materiais lignocelulósicos, processos de polpação e rotas de biorrefinaria.",
+    formacao:"Engenheiro industrial madeireiro · Mestre em Ciência e Engenharia de Materiais · Tecnólogo em Análise e Desenvolvimento de Sistemas",
+    resumo:"Responsável técnico pelos projetos de desenvolvimento, com atuação em materiais lignocelulósicos, processos de polpação e rotas de biorrefinaria.",
     foto:"imagens/matheus.jpeg", linkedin:"" },
 
   { nome:"Ávila Ferreira", cargo:"Vice-presidência",
+    formacao:"Engenheira industrial madeireira · Mestranda em Ciência e Engenharia de Materiais",
     resumo:"Responsável por comunicação estratégica e presença institucional da empresa.",
     foto:"imagens/avila.jpeg", linkedin:"" },
 
   { nome:"Wesley Pires", cargo:"Líder de Produção",
+    formacao:"",
     resumo:"Conduz a produção dos materiais em bancada e o escalonamento dos processos.",
     foto:"imagens/wesley.jpeg", linkedin:"" },
 
   { nome:"Júlia Prates", cargo:"Líder de Sustentabilidade e Meio Ambiente",
+    formacao:"Engenheira ambiental e sanitária · Mestranda em Ciência e Engenharia de Materiais",
     resumo:"Responsável pelas frentes ambientais e pela avaliação de impacto das rotas desenvolvidas.",
     foto:"imagens/julia.jpeg", linkedin:"" },
 
   { nome:"Antônio Motta", cargo:"Líder de Operação",
+    formacao:"",
     resumo:"Responsável pela operação e pela rotina técnica dos projetos em andamento.",
     foto:"imagens/antonio.jpeg", linkedin:"" },
 ];

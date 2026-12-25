@@ -438,3 +438,7 @@ a.contato-cartao:hover{border-color:var(--teal);transform:translateY(-2px)}
 .prod .foto.contem img{object-fit:contain;padding:8px;box-sizing:border-box}
 .dfoto.contem{background:#FFFFFF}
 .dfoto.contem img{object-fit:contain;padding:14px;box-sizing:border-box}
+
+/* formação na página da equipe */
+.person .form{margin:0 0 10px;font-size:14px;line-height:1.5;color:var(--ink-soft);
+  padding-top:9px;border-top:1px solid var(--rule)}

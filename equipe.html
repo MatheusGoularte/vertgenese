@@ -8,14 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612252012">
+<link rel="stylesheet" href="estilo.css?v=202612252024">
 </head>
 <body>
 <main>
 <div class="pagehead"><div class="wrap"><h1>Equipe</h1><p>Equipe multidisciplinar com atuação em materiais, biomassa, biorrefinaria, química aplicada, madeira, tintas, vernizes, embalagens e desenvolvimento de produtos.</p></div></div>
 <section><div class="wrap"><div class="people" id="lista-equipe"></div></div></section>
 </main>
-<script src="dados.js?v=202612252012"></script>
+<script src="dados.js?v=202612252024"></script>
 <script>
 function montaPagina(){
   document.getElementById("lista-equipe").innerHTML = EQUIPE.map(function(p){
@@ -25,12 +25,13 @@ function montaPagina(){
       : '<div class="retrato"><span>'+iniciais+'</span></div>';
     return '<div class="person">'+retrato+'<div class="dados">'+
       '<h3>'+esc(p.nome)+'</h3><p class="role">'+esc(p.cargo)+'</p>'+
+      (p.formacao ? '<p class="form">'+esc(p.formacao)+'</p>' : '')+
       '<p>'+esc(p.resumo)+'</p>'+
       (p.linkedin ? '<p><a href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a></p>' : '')+
       '</div></div>';
   }).join("");
 }
 </script>
-<script src="site.js?v=202612252012"></script>
+<script src="site.js?v=202612252024"></script>
 </body>
 </html>
