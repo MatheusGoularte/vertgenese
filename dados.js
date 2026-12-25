@@ -121,7 +121,7 @@ const EQUIPE = [
   // formacao: opcional - some do card se ficar vazia.
   { nome:"Matheus Goularte", cargo:"Presidência · Pesquisa, Desenvolvimento e Inovação",
     formacao:"Engenheiro industrial madeireiro · Mestre em Ciência e Engenharia de Materiais · Tecnólogo em Análise e Desenvolvimento de Sistemas",
-    resumo:"Responsável técnico pelos projetos de inovação de produto e de processo, da concepção do projeto à entrega ao cliente. Atua em materiais lignocelulósicos, polpação, pirólise e rotas de biorrefinaria, com patentes depositadas na área.",
+    resumo:"Responsável técnico pelos projetos de inovação de produto e de processo, da concepção do projeto à entrega ao cliente.",
     foto:"imagens/matheus.jpeg", linkedin:"" },
 
   { nome:"Ávila Ferreira", cargo:"Vice-presidência",
