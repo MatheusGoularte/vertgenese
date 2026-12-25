@@ -77,9 +77,9 @@ const PRODUTOS = [
     aplicacoes:["Proteção de peças e estruturas metálicas","Primer de base vegetal","Acabamento protetor em ambiente agressivo"] },
 
   { nome:"Tinta preta de alcatrão de madeira", categoria:"Revestimentos", estagio:"Bancada",
-    desc:"Tinta natural, de cor preta própria, obtida do alcatrão da pirólise da madeira.", img:"imagens/tinta-alcatrao.jpg",
-    detalhe:"Tinta de base vegetal com pigmentação própria, obtida do alcatrão gerado na pirólise da madeira. Dispensa pigmento sintético e dá destino a uma fração normalmente descartada no processo de carbonização.\n\nAplicada sobre madeira, forma película escura de acabamento fosco e atua também na proteção da superfície.",
-    aplicacoes:["Pintura e proteção de madeira","Acabamento de peças e mobiliário","Substituição de tintas de base fóssil"] },
+    desc:"Ebanização da madeira com tinta natural obtida do alcatrão da pirólise.", img:"imagens/tinta-alcatrao.jpg",
+    detalhe:"Tinta de base vegetal com pigmentação própria, obtida do alcatrão gerado na pirólise da madeira. Dispensa pigmento sintético e dá destino a uma fração normalmente descartada no processo de carbonização.\n\nAplicada sobre a madeira, promove ebanização: a superfície ganha o tom preto profundo das madeiras nobres escuras, mantendo o desenho dos anéis de crescimento visível sob a película. Aplicada e avaliada em pinus e em eucalipto.",
+    aplicacoes:["Ebanização de madeiras claras","Acabamento de peças e mobiliário","Proteção de superfície","Substituição de tintas de base fóssil"] },
 
   { nome:"Revestimento de MFC para frutas", categoria:"Revestimentos", estagio:"Bancada",
     desc:"Película aplicada na superfície da fruta para prolongar a vida pós-colheita.", img:"imagens/revestimento-frutas.jpg",
