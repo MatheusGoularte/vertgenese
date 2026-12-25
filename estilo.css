@@ -308,3 +308,9 @@ svg.dw .dw-coat{fill:var(--teal);opacity:.55;stroke:none}
 .etapas .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Archivo",sans-serif;font-weight:600;font-size:16px;margin-bottom:14px}
 .etapas h3{font-size:18px;font-weight:600;margin:0 0 8px}
 .etapas p{margin:0;color:var(--ink-soft);font-size:15.5px}
+
+.logo-parceiro{display:block;line-height:0;border-radius:4px;transition:transform .18s ease,opacity .18s ease}
+a.logo-parceiro:hover{transform:translateY(-2px);opacity:.82}
+.parceiro-area{display:block;color:inherit;text-decoration:none}
+.parceiro:has(a.parceiro-area){transition:border-color .18s ease,box-shadow .18s ease}
+.parceiro:has(a.parceiro-area):hover{border-color:var(--verde);box-shadow:0 6px 18px rgba(0,0,0,.08)}

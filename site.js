@@ -99,18 +99,25 @@ function cardProduto(x){
 function montaParceiros(){
   if (typeof PARCEIROS === "undefined") return;
 
+  function comLink(p, dentro, classe){
+    if (!p.site) return '<span class="'+classe+'">'+dentro+'</span>';
+    return '<a class="'+classe+'" href="'+esc(p.site)+'" target="_blank" rel="noopener">'+dentro+'</a>';
+  }
+
   var faixa = document.getElementById("faixa-parceiros");
   if (faixa){
     faixa.innerHTML = PARCEIROS.map(function(p){
-      return '<img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" title="'+esc(p.nome)+'" loading="lazy">';
+      var img = '<img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" title="'+esc(p.nome)+'" loading="lazy">';
+      return comLink(p, img, "logo-parceiro");
     }).join("");
   }
 
   var el = document.getElementById("lista-parceiros");
   if (!el) return;
   el.innerHTML = PARCEIROS.map(function(p){
-    return '<figure class="parceiro"><img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" loading="lazy">'+
-      '<figcaption><strong>'+esc(p.nome)+'</strong><span>'+esc(p.desc)+'</span></figcaption></figure>';
+    var corpo = '<img src="'+esc(p.logo)+'" alt="'+esc(p.nome)+'" loading="lazy">'+
+      '<figcaption><strong>'+esc(p.nome)+'</strong><span>'+esc(p.desc)+'</span></figcaption>';
+    return '<figure class="parceiro">'+comLink(p, corpo, "parceiro-area")+'</figure>';
   }).join("");
 }
 
