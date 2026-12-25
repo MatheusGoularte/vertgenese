@@ -114,7 +114,7 @@ const MIDIA = [
 const EQUIPE = [
   // foto: opcional — caminho do arquivo, com a extensão exata. Vazio = card com as iniciais.
   { nome:"Matheus Goularte", cargo:"Presidência · Pesquisa, Desenvolvimento e Inovação",
-    resumo:"Mestre em Ciência e Engenharia de Materiais pela UFPel e doutorando na mesma área. Atua em materiais lignocelulósicos, pirólise e processos de biorrefinaria.",
+    resumo:"Engenheiro industrial madeireiro, mestre em Ciência e Engenharia de Materiais pela UFPel e doutorando na mesma área. Responsável técnico pelos projetos de desenvolvimento, com atuação em materiais lignocelulósicos, processos de polpação e rotas de biorrefinaria.",
     foto:"imagens/matheus.jpeg", linkedin:"" },
 
   { nome:"Ávila Ferreira", cargo:"Vice-presidência",
