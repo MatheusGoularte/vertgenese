@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612252116">
+<link rel="stylesheet" href="estilo.css?v=202612261213">
 </head>
 <body>
 <main>
@@ -39,7 +39,7 @@
   <div class="wrap">
     <h2>Publicações científicas</h2>
     <p class="sub">Trabalhos revisados por pares e publicados em periódicos internacionais.</p>
-    <ul class="rows" id="lista-publicacoes"></ul>
+    <div class="pubs" id="lista-publicacoes"></div>
   </div>
 </section>
 
@@ -52,7 +52,7 @@
   </div>
 </section>
 </main>
-<script src="dados.js?v=202612252116"></script>
+<script src="dados.js?v=202612261213"></script>
 <script>
 function montaPagina(){
   document.getElementById("lista-patentes").innerHTML = PATENTES.map(function(p){
@@ -61,9 +61,15 @@ function montaPagina(){
   }).join("");
 
   document.getElementById("lista-publicacoes").innerHTML = PUBLICACOES.map(function(a){
-    var t = a.link ? '<a class="t" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+esc(a.titulo)+'</a>'
-                   : '<span class="t">'+esc(a.titulo)+'</span>';
-    return '<li><span class="tag">'+esc(a.ano)+'</span>'+t+'<span class="m">'+esc(a.veiculo)+'</span></li>';
+    var capa = a.img ? '<div class="capa"><img src="'+esc(a.img)+'" alt="" loading="lazy"></div>' : '';
+    var corpo = '<div class="pt">'+
+      '<span class="tag">'+esc(a.ano)+'</span>'+
+      '<span class="t">'+esc(a.titulo)+'</span>'+
+      '<span class="m">'+esc(a.veiculo)+'</span>'+
+    '</div>';
+    return a.link
+      ? '<a class="pub" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+capa+corpo+'</a>'
+      : '<div class="pub">'+capa+corpo+'</div>';
   }).join("");
 
   var m = document.getElementById("lista-midia");
@@ -77,6 +83,6 @@ function montaPagina(){
   }).join("");
 }
 </script>
-<script src="site.js?v=202612252116"></script>
+<script src="site.js?v=202612261213"></script>
 </body>
 </html>

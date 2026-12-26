@@ -9,10 +9,12 @@
 const PUBLICACOES = [
   { titulo:"Alkaline residues from the Kraft process in agricultural chains: an integrative narrative review with conceptual flow and industrial implementation considerations",
     veiculo:"Chemical Engineering Journal: Green and Sustainable", ano:"2026",
+    img:"imagens/publicacoes/cej-green-sustainable.jpg",
     link:"https://www.sciencedirect.com/science/article/pii/S3051003126001072" },
 
   { titulo:"Pyrolysis of rice husk for the production of bioactive compounds with potential in green chemistry and sustainable agriculture",
     veiculo:"Molecules, v. 30, p. 2754", ano:"2025",
+    img:"imagens/publicacoes/molecules-casca-arroz.jpg",
     link:"https://www.mdpi.com/1420-3049/30/13/2754" },
 ];
 
