@@ -89,7 +89,6 @@ def cartao(saida, titulo, chapeu="", foto=None, contem=False, sub=""):
 PAGINAS = [
     ("patentes.png",    "Patentes depositadas no INPI",                             "Conteúdo",   "imagens/gel-mfc-arroz.jpg", False, "Disponíveis para licenciamento ou desenvolvimento conjunto"),
     ("publicacoes.png", "Artigos revisados por pares",                               "Conteúdo",   "imagens/publicacoes/cej-green-sustainable.jpg", True, "Publicados em periódicos internacionais"),
-    ("midia.png",       "Na mídia",                                                  "Conteúdo",   "imagens/vagem-soja.jpg",  False, "Cobertura da imprensa e de agências de fomento"),
     ("blog.png",        "O que aprendemos no laboratório e com a indústria",         "Blog",       "imagens/casca-arroz.jpg", False, ""),
     ("sobre.png",      "Pesquisa e desenvolvimento a partir de biomassa residual", "Sobre",      "imagens/casca-arroz.jpg", False, ""),
     ("equipe.png",     "Equipe técnica",                                           "Equipe",     "imagens/matheus.jpeg",    False, "Engenharia, ciência de materiais e meio ambiente"),

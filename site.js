@@ -4,7 +4,7 @@ const MENU = [
   { rot:"Sobre",    url:"sobre.html",     sub:[ {rot:"A empresa", url:"sobre.html"}, {rot:"Equipe", url:"equipe.html"}, {rot:"Tecnologia", url:"tecnologia.html"} ] },
   { rot:"Produtos", url:"portfolio.html", sub:"categorias" },
   { rot:"Serviços", url:"servicos.html" },
-  { rot:"Conteúdo", url:"conteudo.html",  sub:[ {rot:"Patentes", url:"patentes.html"}, {rot:"Publicações", url:"publicacoes.html"}, {rot:"Na mídia", url:"midia.html"}, {rot:"Blog", url:"blog.html"} ] },
+  { rot:"Conteúdo", url:"conteudo.html",  sub:[ {rot:"Patentes", url:"patentes.html"}, {rot:"Publicações", url:"publicacoes.html"}, {rot:"Blog", url:"blog.html"} ] },
   { rot:"Contato",  url:"contato.html" },
 ];
 
@@ -176,24 +176,6 @@ function montaPublicacoes(id, limite){
     return a.link
       ? '<a class="pub" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+capa+corpo+'</a>'
       : '<div class="pub">'+capa+corpo+'</div>';
-  }).join("");
-}
-
-function montaMidia(id, idVazio, limite){
-  var el = document.getElementById(id);
-  if (!el) return;
-  if (!MIDIA.length){
-    var v = document.getElementById(idVazio);
-    if (v) v.hidden = false;
-    return;
-  }
-  var lista = limite ? MIDIA.slice(0, limite) : MIDIA;
-  el.innerHTML = lista.map(function(x){
-    var thumb = x.img ? '<div class="thumb"><img src="'+esc(x.img)+'" alt=""></div>'
-                      : '<div class="thumb">'+esc(x.veiculo)+'</div>';
-    var corpo = '<div class="body"><strong>'+esc(x.titulo)+'</strong><span>'+esc(x.veiculo)+'</span></div>';
-    return x.link ? '<a class="mcard" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+thumb+corpo+'</a>'
-                  : '<div class="mcard">'+thumb+corpo+'</div>';
   }).join("");
 }
 

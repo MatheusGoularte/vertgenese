@@ -115,10 +115,6 @@ const PRODUTOS = [
 // e use o mesmo nome no campo "categoria" do produto.
 const CATEGORIAS = ["Celulose microfibrilada","Filmes","Revestimentos","Frações da biomassa"];
 
-const MIDIA = [
-  // Ainda sem matérias. Enquanto esta lista estiver vazia, remova a linha
-  // { rot:"Mídia", url:"midia.html" }, da lista MENU em site.js.
-];
 
 const EQUIPE = [
   // foto: opcional - caminho do arquivo, com a extensão exata. Vazio = card com as iniciais.

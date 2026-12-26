@@ -135,7 +135,7 @@ function montaPagina(){
 hoje = datetime.date.today().isoformat()
 fixas = ["", "sobre.html", "equipe.html", "tecnologia.html", "portfolio.html",
          "servicos.html", "conteudo.html", "patentes.html", "publicacoes.html",
-         "midia.html", "blog.html", "contato.html"]
+         "blog.html", "contato.html"]
 linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in fixas:
