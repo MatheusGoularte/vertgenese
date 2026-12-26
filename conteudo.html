@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conteúdo - Vert Genèse</title>
+<meta name="description" content="Artigos, patentes depositadas, publicações científicas e aparições na mídia da Vert Genèse.">
+<link rel="canonical" href="https://vertgenese.com.br/conteudo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vert Genèse">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Conteúdo · Vert Genèse">
+<meta property="og:description" content="Artigos, patentes depositadas, publicações científicas e aparições na mídia da Vert Genèse.">
+<meta property="og:url" content="https://vertgenese.com.br/conteudo.html">
+<meta property="og:image" content="https://vertgenese.com.br/imagens/share/ciencia.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#143320">
+<link rel="icon" type="image/png" href="imagens/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=202612261246">
+</head>
+<body>
+<main>
+<div class="pagehead"><div class="wrap"><h1>Conteúdo</h1><p>A tecnologia que oferecemos é depositada no INPI, publicada e revisada por pares. Aqui ficam a propriedade intelectual, os artigos científicos, a cobertura da imprensa e os textos que escrevemos sobre o que fazemos.</p></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="bloco-topo"><h2>Patentes</h2><a class="maislink" href="patentes.html">Ver todas</a></div>
+    <p class="sub">Propriedade intelectual depositada, disponível para licenciamento ou desenvolvimento conjunto.</p>
+    <ul class="rows" id="lista-patentes"></ul>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="bloco-topo"><h2>Publicações científicas</h2><a class="maislink" href="publicacoes.html">Ver todas</a></div>
+    <p class="sub">Trabalhos revisados por pares e publicados em periódicos internacionais.</p>
+    <div class="pubs" id="lista-publicacoes"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="bloco-topo"><h2>Na mídia</h2><a class="maislink" href="midia.html">Ver todas</a></div>
+    <p class="sub">Cobertura da imprensa e de agências de fomento.</p>
+    <div class="cards" id="lista-midia"></div>
+    <p class="sub vazio" id="midia-vazio" hidden>Ainda não há matérias publicadas.</p>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="bloco-topo"><h2>Blog</h2><a class="maislink" href="blog.html">Ver todos os textos</a></div>
+    <p class="sub">O que aprendemos no laboratório e na conversa com a indústria.</p>
+    <div class="artigos" id="lista-artigos"></div>
+    <p class="sub vazio" id="artigos-vazio" hidden>Ainda não há textos publicados.</p>
+  </div>
+</section>
+</main>
+<script src="dados.js?v=202612261246"></script>
+<script>
+function montaPagina(){
+  montaPatentes("lista-patentes");
+  montaPublicacoes("lista-publicacoes", 2);
+  montaMidia("lista-midia", "midia-vazio", 3);
+  montaArtigos("lista-artigos", "artigos-vazio", 2);
+}
+</script>
+<script src="site.js?v=202612261246"></script>
+</body>
+</html>

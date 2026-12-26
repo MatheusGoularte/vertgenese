@@ -88,16 +88,62 @@ for p in dados["PRODUTOS"]:
     gerados.append(s)
     print("ok", s + ".html")
 
+# ---------------- paginas do blog ----------------
+MODELO_POST = MODELO.replace('<meta property="og:type" content="product">',
+                             '<meta property="og:type" content="article">')
+
+CORPO_POST = """<main>
+<section><div class="wrap"><article class="post" id="conteudo"></article></div></section>
+</main>"""
+
+artigos = []
+for a in dados.get("ARTIGOS", []):
+    s = a["slug"]
+    url = BASE + "/" + s + ".html"
+    pag = MODELO_POST.format(
+        titulo=html.escape(a["titulo"], quote=True),
+        desc=html.escape(a.get("resumo", ""), quote=True),
+        url=url, slug=s, v=v,
+        cartao=BASE + "/imagens/share/a-" + s + ".png")
+    # troca o corpo e o script do modelo de produto pelo do texto
+    ini = pag.index("<main>"); fim = pag.index("</main>") + len("</main>")
+    pag = pag[:ini] + CORPO_POST + pag[fim:]
+    ini = pag.index("<script>"); fim = pag.index("</script>") + len("</script>")
+    pag = pag[:ini] + """<script>
+var ALVO = \"""" + s + """\";
+function montaPagina(){
+  var x = ARTIGOS.filter(function(p){ return (p.slug || slug(p.titulo)) === ALVO; })[0];
+  var el = document.getElementById("conteudo");
+  if (!x){ el.innerHTML = '<h2>Texto não encontrado</h2><a class="maislink" href="blog.html">Voltar ao blog</a>'; return; }
+  var capa = x.img ? '<div class="pcapa"><img src="'+esc(x.img)+'" alt=""></div>' : '';
+  el.innerHTML =
+    '<a class="voltar" href="blog.html">&larr; Voltar ao blog</a>'+
+    '<div class="ptopo"><span class="pdata">'+esc(dataBR(x.data))+'</span>'+
+      '<h1>'+esc(x.titulo)+'</h1>'+
+      '<p class="pres">'+esc(x.resumo)+'</p></div>'+
+    capa+
+    '<div class="corpo">'+corpoArtigo(x.corpo)+'</div>'+
+    '<div class="pfim"><a class="btn" href="contato.html">Falar com a equipe técnica</a></div>';
+}
+</script>""" + pag[fim:]
+    with open(os.path.join(RAIZ, s + ".html"), "w", encoding="utf-8") as f:
+        f.write(pag)
+    artigos.append(s)
+    print("ok", s + ".html")
+
 # sitemap
 hoje = datetime.date.today().isoformat()
 fixas = ["", "sobre.html", "equipe.html", "tecnologia.html", "portfolio.html",
-         "servicos.html", "ciencia.html", "contato.html"]
+         "servicos.html", "conteudo.html", "patentes.html", "publicacoes.html",
+         "midia.html", "blog.html", "contato.html"]
 linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in fixas:
     pri = "1.0" if u == "" else "0.8"
     linhas.append(f"  <url><loc>{BASE}/{u}</loc><lastmod>{hoje}</lastmod><priority>{pri}</priority></url>")
 for s in gerados:
+    linhas.append(f"  <url><loc>{BASE}/{s}.html</loc><lastmod>{hoje}</lastmod><priority>0.7</priority></url>")
+for s in artigos:
     linhas.append(f"  <url><loc>{BASE}/{s}.html</loc><lastmod>{hoje}</lastmod><priority>0.7</priority></url>")
 linhas.append("</urlset>")
 with open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8") as f:

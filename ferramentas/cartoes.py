@@ -87,6 +87,10 @@ def cartao(saida, titulo, chapeu="", foto=None, contem=False, sub=""):
 
 # ---------- paginas ----------
 PAGINAS = [
+    ("patentes.png",    "Patentes depositadas no INPI",                             "Conteúdo",   "imagens/gel-mfc-arroz.jpg", False, "Disponíveis para licenciamento ou desenvolvimento conjunto"),
+    ("publicacoes.png", "Artigos revisados por pares",                               "Conteúdo",   "imagens/publicacoes/cej-green-sustainable.jpg", True, "Publicados em periódicos internacionais"),
+    ("midia.png",       "Na mídia",                                                  "Conteúdo",   "imagens/vagem-soja.jpg",  False, "Cobertura da imprensa e de agências de fomento"),
+    ("blog.png",        "O que aprendemos no laboratório e com a indústria",         "Blog",       "imagens/casca-arroz.jpg", False, ""),
     ("sobre.png",      "Pesquisa e desenvolvimento a partir de biomassa residual", "Sobre",      "imagens/casca-arroz.jpg", False, ""),
     ("equipe.png",     "Equipe técnica",                                           "Equipe",     "imagens/matheus.jpeg",    False, "Engenharia, ciência de materiais e meio ambiente"),
     ("tecnologia.png", "Rotas de biorrefinaria para correntes residuais",           "Tecnologia", "imagens/gel-mfc-arroz.jpg", False, ""),
@@ -105,3 +109,8 @@ for p in dados["PRODUTOS"]:
     contem = p.get("encaixe") == "inteiro"
     print("produto", cartao("p-" + p["slug"] + ".png", p["nome"], p.get("categoria", ""),
                             p.get("img") or None, contem, p.get("desc", "")))
+
+# ---------- artigos do blog ----------
+for a in dados.get("ARTIGOS", []):
+    print("artigo", cartao("a-" + a["slug"] + ".png", a["titulo"], "Blog",
+                           a.get("img") or None, False, a.get("resumo", "")))

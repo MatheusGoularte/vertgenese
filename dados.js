@@ -160,6 +160,23 @@ const PARCEIROS = [
   { nome:"MAI/DAI · CNPq", desc:"Mestrado e Doutorado Acadêmico para Inovação", logo:"imagens/parceiros/mai-dai.png" },
 ];
 
+const ARTIGOS = [
+  // Nenhum texto publicado ainda. Para publicar, acrescente um item assim:
+  //
+  // { titulo:"Título do texto",
+  //   slug:"endereco-curto",              // vira endereco-curto.html
+  //   data:"2026-12-26",                  // AAAA-MM-DD
+  //   resumo:"Uma ou duas frases, aparecem na lista e ao compartilhar o link.",
+  //   img:"imagens/alguma-foto.jpg",
+  //   corpo:`Texto corrido.
+  //
+  // ## Subtítulo
+  //
+  // Outro parágrafo. "### " vira sub-subtítulo e "- " vira item de lista.` },
+  //
+  // Depois rode: python3 ferramentas/cartoes.py && python3 ferramentas/gerar_produtos.py && ./bump.sh
+];
+
 const CONTATO = {
   email:"vertgenese@gmail.com",
   whatsapp:"",                        // vazio = o link de WhatsApp não aparece

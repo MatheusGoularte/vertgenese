@@ -2,11 +2,42 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Vert Genèse</title>
-<link rel="canonical" href="https://vertgenese.com.br/ciencia.html">
-<meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0; url=ciencia.html">
-<script>location.replace("ciencia.html");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Na mídia - Vert Genèse</title>
+<meta name="description" content="Cobertura da imprensa e de agências de fomento sobre a Vert Genèse.">
+<link rel="canonical" href="https://vertgenese.com.br/midia.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vert Genèse">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Na mídia · Vert Genèse">
+<meta property="og:description" content="Cobertura da imprensa e de agências de fomento sobre a Vert Genèse.">
+<meta property="og:url" content="https://vertgenese.com.br/midia.html">
+<meta property="og:image" content="https://vertgenese.com.br/imagens/share/midia.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#143320">
+<link rel="icon" type="image/png" href="imagens/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=202612261246">
 </head>
-<body><p>Esta página passou a fazer parte de <a href="ciencia.html">Na mídia, patentes e publicações</a>.</p></body>
+<body>
+<main>
+<div class="pagehead"><div class="wrap"><h1>Na mídia</h1><p>Cobertura da imprensa e de agências de fomento sobre o que desenvolvemos.</p></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="cards" id="lista-midia"></div>
+    <p class="sub vazio" id="midia-vazio" hidden>Ainda não há matérias publicadas. Enquanto isso, as patentes depositadas e os artigos revisados por pares estão em <a href="patentes.html">Patentes</a> e <a href="publicacoes.html">Publicações</a>.</p>
+  </div>
+</section>
+</main>
+<script src="dados.js?v=202612261246"></script>
+<script>
+function montaPagina(){ montaMidia("lista-midia", "midia-vazio"); }
+</script>
+<script src="site.js?v=202612261246"></script>
+</body>
 </html>

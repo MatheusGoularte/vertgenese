@@ -4,7 +4,7 @@ const MENU = [
   { rot:"Sobre",    url:"sobre.html",     sub:[ {rot:"A empresa", url:"sobre.html"}, {rot:"Equipe", url:"equipe.html"}, {rot:"Tecnologia", url:"tecnologia.html"} ] },
   { rot:"Produtos", url:"portfolio.html", sub:"categorias" },
   { rot:"Serviços", url:"servicos.html" },
-  { rot:"Na mídia", url:"ciencia.html" },
+  { rot:"Conteúdo", url:"conteudo.html",  sub:[ {rot:"Patentes", url:"patentes.html"}, {rot:"Publicações", url:"publicacoes.html"}, {rot:"Na mídia", url:"midia.html"}, {rot:"Blog", url:"blog.html"} ] },
   { rot:"Contato",  url:"contato.html" },
 ];
 
@@ -37,7 +37,8 @@ function ajustaFavicon(){
 
 function montaCabecalho(){
   var atual = (location.pathname.split("/").pop() || "index.html");
-  if (["patentes.html","publicacoes.html","midia.html"].indexOf(atual) >= 0) atual = "ciencia.html";
+  if (["patentes.html","publicacoes.html","midia.html","blog.html","ciencia.html"].indexOf(atual) >= 0) atual = "conteudo.html";
+  if (typeof ARTIGOS !== "undefined" && ARTIGOS.some(function(a){ return (a.slug || slug(a.titulo)) + ".html" === atual; })) atual = "conteudo.html";
   if (["equipe.html","tecnologia.html"].indexOf(atual) >= 0) atual = "sobre.html";
   var itens = MENU.map(function(m){
     var sub = "";
@@ -140,6 +141,102 @@ function montaParceiros(){
       '<figcaption><strong>'+esc(p.nome)+'</strong><span>'+esc(p.desc)+'</span></figcaption>';
     return '<figure class="parceiro">'+comLink(p, corpo, "parceiro-area")+'</figure>';
   }).join("");
+}
+
+/* ---------- blocos reaproveitados pelas páginas de conteúdo ---------- */
+
+function dataBR(iso){
+  var m = ["janeiro","fevereiro","março","abril","maio","junho",
+           "julho","agosto","setembro","outubro","novembro","dezembro"];
+  var p = String(iso).split("-");
+  if (p.length !== 3) return iso;
+  return Number(p[2]) + " de " + m[Number(p[1]) - 1] + " de " + p[0];
+}
+
+function slugArtigo(a){ return a.slug || slug(a.titulo); }
+
+function montaPatentes(id){
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.innerHTML = PATENTES.map(function(p){
+    return '<li><span class="tag">'+esc(p.ano)+'</span><span class="t">'+esc(p.titulo)+'</span>'+
+      '<span class="m">'+esc(p.numero)+(p.nota ? ' &middot; '+esc(p.nota) : '')+'</span></li>';
+  }).join("");
+}
+
+function montaPublicacoes(id, limite){
+  var el = document.getElementById(id);
+  if (!el) return;
+  var lista = limite ? PUBLICACOES.slice(0, limite) : PUBLICACOES;
+  el.innerHTML = lista.map(function(a){
+    var capa = a.img ? '<div class="capa"><img src="'+esc(a.img)+'" alt="" loading="lazy"></div>' : '';
+    var corpo = '<div class="pt"><span class="tag">'+esc(a.ano)+'</span>'+
+      '<span class="t">'+esc(a.titulo)+'</span>'+
+      '<span class="m">'+esc(a.veiculo)+'</span></div>';
+    return a.link
+      ? '<a class="pub" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+capa+corpo+'</a>'
+      : '<div class="pub">'+capa+corpo+'</div>';
+  }).join("");
+}
+
+function montaMidia(id, idVazio, limite){
+  var el = document.getElementById(id);
+  if (!el) return;
+  if (!MIDIA.length){
+    var v = document.getElementById(idVazio);
+    if (v) v.hidden = false;
+    return;
+  }
+  var lista = limite ? MIDIA.slice(0, limite) : MIDIA;
+  el.innerHTML = lista.map(function(x){
+    var thumb = x.img ? '<div class="thumb"><img src="'+esc(x.img)+'" alt=""></div>'
+                      : '<div class="thumb">'+esc(x.veiculo)+'</div>';
+    var corpo = '<div class="body"><strong>'+esc(x.titulo)+'</strong><span>'+esc(x.veiculo)+'</span></div>';
+    return x.link ? '<a class="mcard" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+thumb+corpo+'</a>'
+                  : '<div class="mcard">'+thumb+corpo+'</div>';
+  }).join("");
+}
+
+function montaArtigos(id, idVazio, limite){
+  var el = document.getElementById(id);
+  if (!el) return;
+  if (typeof ARTIGOS === "undefined" || !ARTIGOS.length){
+    var v = document.getElementById(idVazio);
+    if (v) v.hidden = false;
+    return;
+  }
+  var lista = ARTIGOS.slice().sort(function(a,b){ return a.data < b.data ? 1 : -1; });
+  if (limite) lista = lista.slice(0, limite);
+  el.innerHTML = lista.map(function(a){
+    var capa = a.img ? '<div class="acapa"><img src="'+esc(a.img)+'" alt="" loading="lazy"></div>' : '';
+    return '<a class="artigo" href="'+encodeURIComponent(slugArtigo(a))+'.html">'+capa+
+      '<div class="at"><span class="tag">'+esc(dataBR(a.data))+'</span>'+
+      '<span class="t">'+esc(a.titulo)+'</span>'+
+      '<span class="m">'+esc(a.resumo)+'</span>'+
+      '<span class="ler">Ler o texto</span></div></a>';
+  }).join("");
+}
+
+function corpoArtigo(texto){
+  var blocos = String(texto || "").split("\n\n");
+  var saida = "", lista = [];
+  function fechaLista(){
+    if (lista.length){ saida += '<ul class="aplic">'+lista.join("")+'</ul>'; lista = []; }
+  }
+  blocos.forEach(function(b){
+    b = b.trim();
+    if (!b) return;
+    if (b.indexOf("### ") === 0){ fechaLista(); saida += '<h3>'+esc(b.slice(4))+'</h3>'; return; }
+    if (b.indexOf("## ") === 0){ fechaLista(); saida += '<h2>'+esc(b.slice(3))+'</h2>'; return; }
+    if (b.indexOf("- ") === 0){
+      b.split("\n").forEach(function(li){ lista.push('<li>'+esc(li.replace(/^- /, ""))+'</li>'); });
+      return;
+    }
+    fechaLista();
+    saida += '<p>'+esc(b)+'</p>';
+  });
+  fechaLista();
+  return saida;
 }
 
 document.addEventListener("DOMContentLoaded", function(){
