@@ -96,10 +96,11 @@ const PRODUTOS = [
     detalhe:"A casca de arroz é uma das biomassas com maior teor de sílica. A fração mineral pode ser recuperada com elevada área superficial, o que interessa a mercados de carga mineral, adsorventes e materiais cimentícios.",
     aplicacoes:["Carga mineral","Adsorventes","Adição em materiais cimentícios"] },
 
-  { nome:"Gomas da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
-    desc:"Polissacarídeos extraídos da biomassa, com potencial espessante.", img:"",
-    detalhe:"Polissacarídeos extraídos durante o fracionamento da biomassa, com comportamento espessante em meio aquoso.",
-    aplicacoes:["Espessante em formulações aquosas","Aditivo de reologia"] },
+  { nome:"Açúcares de baixa massa molecular", categoria:"Frações da biomassa", estagio:"Bancada",
+    desc:"Monossacarídeos e oligossacarídeos recuperados do fracionamento da biomassa.",
+    img:"imagens/embalagem-acucares.jpg", encaixe:"inteiro",
+    detalhe:"Fração de açúcares de baixa massa molecular, monossacarídeos e oligossacarídeos, recuperada no fracionamento da biomassa lignocelulósica. Sai do mesmo processo que gera a celulose, a lignina e a sílica, em rota de biorrefinaria, e por isso não concorre com o uso alimentar do grão.\n\nÉ a fração que interessa a quem precisa de substrato fermentável de origem renovável ou de açúcares funcionais para formulação.",
+    aplicacoes:["Substrato para fermentação","Oligossacarídeos para formulação","Insumo de base renovável para química verde"] },
 
   { nome:"Lignina da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
     desc:"Lignina isolada, matéria-prima para resinas, dispersantes e revestimentos.", img:"",
