@@ -103,7 +103,8 @@ const PRODUTOS = [
     aplicacoes:["Substrato para fermentação","Oligossacarídeos para formulação","Insumo de base renovável para química verde"] },
 
   { nome:"Lignina da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
-    desc:"Lignina isolada, matéria-prima para resinas, dispersantes e revestimentos.", img:"",
+    desc:"Lignina técnica isolada, matéria-prima para resinas, dispersantes e revestimentos.",
+    img:"imagens/embalagem-lignina.jpg", encaixe:"inteiro",
     detalhe:"Lignina recuperada do licor de fracionamento. É a fração aromática da biomassa e a de maior valor potencial, com uso em resinas, dispersantes, antioxidantes e revestimentos.",
     aplicacoes:["Resinas e adesivos","Dispersantes","Revestimentos funcionais"] },
 ];
