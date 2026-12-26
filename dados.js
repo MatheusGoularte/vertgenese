@@ -92,7 +92,7 @@ const PRODUTOS = [
     aplicacoes:["Insumo para produção de MFC","Base para derivados celulósicos"] },
 
   { nome:"Sílica da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
-    desc:"Sílica obtida da fração mineral, com aplicação em cargas e adsorventes.", img:"",
+    desc:"Sílica obtida da fração mineral, com aplicação em cargas e adsorventes.", img:"imagens/embalagem-silica.jpg", encaixe:"inteiro",
     detalhe:"A casca de arroz é uma das biomassas com maior teor de sílica. A fração mineral pode ser recuperada com elevada área superficial, o que interessa a mercados de carga mineral, adsorventes e materiais cimentícios.",
     aplicacoes:["Carga mineral","Adsorventes","Adição em materiais cimentícios"] },
 
