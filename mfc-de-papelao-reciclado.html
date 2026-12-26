@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MFC de papelão reciclado - Vert Genèse</title>
+<meta name="description" content="Repolpação de aparas de papelão ondulado como fonte de fibra.">
+<link rel="canonical" href="https://vertgenese.com.br/mfc-de-papelao-reciclado.html">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Vert Genèse">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="MFC de papelão reciclado">
+<meta property="og:description" content="Repolpação de aparas de papelão ondulado como fonte de fibra.">
+<meta property="og:url" content="https://vertgenese.com.br/mfc-de-papelao-reciclado.html">
+<meta property="og:image" content="https://vertgenese.com.br/imagens/share/p-mfc-de-papelao-reciclado.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#143320">
+<link rel="icon" type="image/png" href="imagens/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=202612252109">
+</head>
+<body>
+<main>
+<section><div class="wrap" id="conteudo"></div></section>
+</main>
+<script src="dados.js?v=202612252109"></script>
+<script>
+var ALVO = "mfc-de-papelao-reciclado";
+function montaPagina(){
+  var x = PRODUTOS.filter(function(p){ return slug(p.nome) === ALVO; })[0];
+  var el = document.getElementById("conteudo");
+  if (!x){
+    el.innerHTML = '<h2>Produto não encontrado</h2><p class="sub">O material que você procura pode ter mudado de nome.</p>'+
+      '<a class="maislink" href="portfolio.html">Voltar aos produtos</a>';
+    return;
+  }
+  var dcls = "dfoto" + (x.encaixe === "inteiro" ? " contem" : "");
+  var foto = x.img ? '<div class="'+dcls+'"><img src="'+esc(x.img)+'" alt="'+esc(x.nome)+'"></div>'
+                   : '<div class="'+dcls+'">'+ICONE_FIBRA+'</div>';
+  var corpo = String(x.detalhe || x.desc || "").split("\n\n")
+    .map(function(par){ return '<p>'+esc(par)+'</p>'; }).join("");
+  var aplic = (x.aplicacoes && x.aplicacoes.length)
+    ? '<h2>Aplicações</h2><ul class="aplic">'+x.aplicacoes.map(function(u){ return '<li>'+esc(u)+'</li>'; }).join("")+'</ul>' : "";
+  el.innerHTML =
+    '<a class="voltar" href="portfolio.html">&larr; Voltar aos produtos</a>'+
+    '<div class="dcabec">'+foto+
+      '<div><h1>'+esc(x.nome)+'</h1>'+
+        '<div class="dmeta"><span>'+esc(x.categoria)+'</span>'+
+        (x.estagio ? '<span class="estag">'+esc(x.estagio)+'</span>' : '')+'</div>'+
+        '<div class="corpo">'+corpo+'</div>'+aplic+
+        '<div class="dcta"><a class="btn" href="contato.html">Solicitar ficha técnica ou amostra</a></div>'+
+      '</div></div>';
+}
+</script>
+<script src="site.js?v=202612252109"></script>
+</body>
+</html>
