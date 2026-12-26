@@ -87,7 +87,7 @@ const PRODUTOS = [
     aplicacoes:["Prolongamento de vida útil pós-colheita","Redução de perdas no transporte e no varejo"] },
 
   { nome:"Celulose da casca de arroz", categoria:"Frações da biomassa", estagio:"Bancada",
-    desc:"Fração celulósica isolada, insumo para fibra, filme e derivados.", img:"imagens/celulose-arroz.jpg",
+    desc:"Fração celulósica isolada, insumo para fibra, filme e derivados.", img:"imagens/embalagem-celulose-arroz.jpg", encaixe:"inteiro",
     detalhe:"Fração celulósica isolada por rota de fracionamento da casca de arroz, servindo de insumo para as demais linhas da empresa e para derivados de celulose.",
     aplicacoes:["Insumo para produção de MFC","Base para derivados celulósicos"] },
 
