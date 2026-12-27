@@ -221,10 +221,33 @@ function corpoArtigo(texto){
   return saida;
 }
 
+/* ---------- vídeo do YouTube sem carregar nada antes do clique ---------- */
+function montaVideo(){
+  var cx = document.getElementById("video-institucional");
+  if (!cx) return;
+  var bt = cx.querySelector(".play");
+  if (!bt) return;
+  bt.addEventListener("click", function(){
+    var id = cx.getAttribute("data-video");
+    var titulo = cx.getAttribute("data-titulo") || "Vídeo";
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) +
+            "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+    f.title = titulo;
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.setAttribute("allowfullscreen", "");
+    cx.innerHTML = "";
+    cx.appendChild(f);
+    cx.classList.add("tocando");
+  });
+}
+
 document.addEventListener("DOMContentLoaded", function(){
   ajustaFavicon();
   montaCabecalho();
   if (typeof montaPagina === "function") montaPagina();
   montaParceiros();
+  montaVideo();
   montaRodape();
 });

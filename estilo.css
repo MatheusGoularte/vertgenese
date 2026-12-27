@@ -513,3 +513,28 @@ a.pub:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 8px
   .post .corpo h2{font-size:22px}
   .post .pcapa img{aspect-ratio:16/9}
 }
+
+/* vídeo institucional */
+.secao-video{text-align:center}
+.secao-video h2{margin-bottom:10px}
+.secao-video .sub{margin:0 auto 28px;max-width:620px}
+.video{position:relative;width:100%;max-width:980px;margin:0 auto;aspect-ratio:16/9;
+  border-radius:10px;overflow:hidden;background:#0E2A19;border:1px solid var(--rule);
+  box-shadow:0 10px 30px rgba(0,0,0,.14);cursor:pointer}
+.video .capa{width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .4s ease,filter .3s ease}
+.video:hover .capa{transform:scale(1.02);filter:brightness(.92)}
+.video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  width:100%;height:100%;border:0;background:none;cursor:pointer;padding:0}
+.video .play svg{width:94px;height:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35));
+  transition:transform .2s ease}
+.video .play .fundo{fill:#1A4D2E;fill-opacity:.88}
+.video .play .seta{fill:#FFFFFF}
+.video:hover .play svg{transform:scale(1.08)}
+.video:hover .play .fundo{fill:#C0392B;fill-opacity:1}
+.video.tocando{cursor:default}
+.video iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:760px){
+  .video{border-radius:8px}
+  .video .play svg{width:68px}
+}

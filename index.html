@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612261851">
+<link rel="stylesheet" href="estilo.css?v=202612262317">
 </head>
 <body>
 <main>
@@ -51,6 +51,23 @@
     </div>
   </div>
 </div>
+
+<section class="tint secao-video">
+  <div class="wrap">
+    <h2>Conheça a Vert Genèse</h2>
+    <p class="sub">Quem somos, o que fazemos e como o resíduo da indústria vira matéria-prima.</p>
+    <div class="video" id="video-institucional" data-video="GvaUsTjbQuY" data-titulo="Vídeo institucional da Vert Genèse">
+      <img class="capa" src="https://i.ytimg.com/vi/GvaUsTjbQuY/maxresdefault.jpg" alt=""
+           onerror="this.src='imagens/casca-arroz.jpg'">
+      <button class="play" type="button" aria-label="Assistir ao vídeo institucional">
+        <svg viewBox="0 0 68 48" aria-hidden="true">
+          <path class="fundo" d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2 0 34 0 34 0S12.8 0 7.5 1.7a8.6 8.6 0 0 0-6 6A90 90 0 0 0 0 24a90 90 0 0 0 1.5 16.3 8.6 8.6 0 0 0 6 6C12.8 48 34 48 34 48s21.2 0 26.5-1.7a8.6 8.6 0 0 0 6-6A90 90 0 0 0 68 24a90 90 0 0 0-1.5-16.3z"/>
+          <path class="seta" d="M27 34V14l18 10-18 10z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
 
 <div class="faixa-parceiros">
   <div class="wrap">
@@ -92,13 +109,13 @@
   </div>
 </section>
 </main>
-<script src="dados.js?v=202612261851"></script>
+<script src="dados.js?v=202612262317"></script>
 <script>
 function montaPagina(){
   document.getElementById("destaques").innerHTML =
     PRODUTOS.slice(0,4).map(cardProduto).join("");
 }
 </script>
-<script src="site.js?v=202612261851"></script>
+<script src="site.js?v=202612262317"></script>
 </body>
 </html>
