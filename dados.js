@@ -180,6 +180,7 @@ const CONTATO = {
   cnpj:"53.927.908/0001-01",
   linkedin:"https://www.linkedin.com/company/vert-genese",
   instagram:"https://www.instagram.com/vertgenese/",
+  youtube:"https://www.youtube.com/@VertGen%C3%A8se",
 };
 
 /* ═══════════ FIM DO CONTEÚDO EDITÁVEL ═══════════ */

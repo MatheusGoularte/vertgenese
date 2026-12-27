@@ -99,6 +99,7 @@ function montaRodape(){
     (CONTATO.whatsapp ? '<a href="https://wa.me/'+esc(CONTATO.whatsapp)+'" target="_blank" rel="noopener">WhatsApp</a>' : '') +
     (CONTATO.linkedin ? '<a href="'+esc(CONTATO.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>' : '') +
     (CONTATO.instagram ? '<a href="'+esc(CONTATO.instagram)+'" target="_blank" rel="noopener">Instagram</a>' : '') +
+    (CONTATO.youtube ? '<a href="'+esc(CONTATO.youtube)+'" target="_blank" rel="noopener">YouTube</a>' : '') +
     '<p>'+esc(CONTATO.cidade)+'</p>';
   document.body.insertAdjacentHTML("beforeend",
     '<div class="rodape"><div class="wrap"><div class="cols">'+
